@@ -1,0 +1,14 @@
+{
+  "name": "ender/asset",
+  "description": "Standalone safe local asset URL generator for Ender web applications.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Asset\\": ""
+    }
+  }
+}
