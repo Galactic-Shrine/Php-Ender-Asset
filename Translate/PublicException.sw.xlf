@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sw" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Njia ya msingi ya mali lazima iwe njia kamili ya URL.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Toleo la mali isiyohamishika.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Njia za fedha lazima ziwe na mwelekeo wa ndani.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Njia ya malipo ni marufuku.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Mali haiwezi kunakiliwa.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>Hata hivyo, lengo la mradi huo halikuweza kufikiwa.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Viungo vilivyounganishwa haviwezi kutumika kuchapisha mali.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Faili zilizounganishwa haziwezi kutumika kuchapisha mali.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

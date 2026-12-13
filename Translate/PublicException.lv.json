@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Aktīvu bāzes ceļam jābūt vietējam absolūtajam URL ceļam.",
+  "ender.asset.invalid_version": "Nederīga aktīvu versija.",
+  "ender.asset.invalid_path": "Aktīvu veidiem jābūt relatīviem vietējiem ceļiem.",
+  "ender.asset.traversal": "Aktīvu ceļu traversāls ir aizliegts.",
+  "ender.assets.copy_failed": "Aktīvu neizdevās nokopēt.",
+  "ender.assets.directory_create_failed": "Nevarēja izveidot aktīvu galamērķi.",
+  "ender.assets.directory_links_forbidden": "Saistītos direktorijus nevar izmantot aktīvu publicēšanai.",
+  "ender.assets.file_links_forbidden": "Saistītos failus nevar izmantot aktīvu publicēšanai."
+}

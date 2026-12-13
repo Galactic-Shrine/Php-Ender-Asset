@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "La ruta de base d'activos tien de ser una ruta URL absoluta local."
+ender.asset.invalid_version: "La versión de los activos envaloráu."
+ender.asset.invalid_path: "Los caminos de activu tienen que ser los caminos relativos locales."
+ender.asset.traversal: "El percorríu de la ruta d'activos ye prohibíu."
+ender.assets.copy_failed: "La propiedá nun podía ser copiada."
+ender.assets.directory_create_failed: "El destín del activu nun podía crease."
+ender.assets.directory_links_forbidden: "Los directorios enllazados nun pueden utilizase pa publicar activos."
+ender.assets.file_links_forbidden: "Los arquivos enlazados nun pueden utilizase pa publicar activos."

@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Umkhakha ibhizinisi kufanele kuyinto umkhakha ye-URL ye-local.",
+  "ender.asset.invalid_version": "Invalid imikhiqizo version.",
+  "ender.asset.invalid_path": "Umkhakha imikhiqizo kufanele kuyinto umkhakha imikhiqizo.",
+  "ender.asset.traversal": "Ukukhanyisa isitimela isitimela isitimela.",
+  "ender.assets.copy_failed": "I-acts ayikwazi ukufaka.",
+  "ender.assets.directory_create_failed": "Umthamo isikhwama ayikwazi ukuvelisa.",
+  "ender.assets.directory_links_forbidden": "I-diagnostika zokusetshenziswa ku-publish imikhiqizo.",
+  "ender.assets.file_links_forbidden": "I-file yokusebenzisa ku-publish imikhiqizo."
+}

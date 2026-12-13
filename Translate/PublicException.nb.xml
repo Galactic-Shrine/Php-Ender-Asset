@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset Base bane må være en lokal absolutt URL sti.</text>
+  <text key="ender.asset.invalid_version">Ugyldig kapitalversjon.</text>
+  <text key="ender.asset.invalid_path">Assetsstiene må være relative lokale stier.</text>
+  <text key="ender.asset.traversal">Det er forbudt å gå på banen.</text>
+  <text key="ender.assets.copy_failed">Eiendommen kunne ikke kopieres.</text>
+  <text key="ender.assets.directory_create_failed">Destinasjonen kunne ikke opprettes.</text>
+  <text key="ender.assets.directory_links_forbidden">Lenkede mapper kan ikke brukes til å publisere eiendeler.</text>
+  <text key="ender.assets.file_links_forbidden">Lenkede filer kan ikke brukes til å publisere eiendeler.</text>
+</translations>

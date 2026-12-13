@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset-bazpado devas esti loka absoluta URL pado.</text>
+  <text key="ender.asset.invalid_version">Invalida aktiva versio.</text>
+  <text key="ender.asset.invalid_path">Asset padoj devas esti relativaj lokaj vojoj.</text>
+  <text key="ender.asset.traversal">Asset pado krucas estas malpermesita.</text>
+  <text key="ender.assets.copy_failed">La aktivaĵo ne povus esti kopiita.</text>
+  <text key="ender.assets.directory_create_failed">La aktiva destino ne povus esti kreita.</text>
+  <text key="ender.assets.directory_links_forbidden">Ligitaj adresaroj ne povas esti uzitaj por publikigi aktivaĵojn.</text>
+  <text key="ender.assets.file_links_forbidden">Ligitaj dosieroj ne povas esti uzitaj por publikigi aktivaĵojn.</text>
+</translations>

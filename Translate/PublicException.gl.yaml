@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "O camiño de base debe ser un enderezo URL absoluto local."
+ender.asset.invalid_version: "Versión de activos non válidos."
+ender.asset.invalid_path: "Os camiños deben ser de carácter local."
+ender.asset.traversal: "Queda prohibido o transporte por estrada."
+ender.assets.copy_failed: "Non se pode copiar o activo."
+ender.assets.directory_create_failed: "Non se puido crear o destino de activos."
+ender.assets.directory_links_forbidden: "Os directorios enlazados non se poden usar para publicar activos."
+ender.assets.file_links_forbidden: "Os ficheiros enlazados non se poden utilizar para publicar activos."

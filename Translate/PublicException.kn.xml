@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset Base Path is a local absolute URL path.ಅದನ್ನು ಆಧರಿಸಿ, ಆಧರಿಸಿ, ಆಧರಿಸಿ, ಆಧರಿಸಿ, ಆಧರಿಸಿ, ಆಧರಿಸಿ, ಆಧರಿಸಿ.</text>
+  <text key="ender.asset.invalid_version">Invalid asset version ಎಂದು ತಿಳಿದು ಬಂದಿದೆ.</text>
+  <text key="ender.asset.invalid_path">ಮೌಲ್ಯದ ಉತ್ಪನ್ನಗಳು Relative Local Paths ஆக இருக்க வேண்டும்.</text>
+  <text key="ender.asset.traversal">ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್ ನಲ್ಲಿ ಬೋನಸ್</text>
+  <text key="ender.assets.copy_failed">ಪರಿಸರವನ್ನು ಅನ್ವಯಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.assets.directory_create_failed">ಪರಿಸರದ ಪರಿಸರವನ್ನು ಸ್ಥಾಪಿಸುವುದರ ಮೂಲಕ ಪರಿಸರವನ್ನು ಸ್ಥಾಪಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.assets.directory_links_forbidden">Linked directories can not be used to publish assets (ಸಾಮಾನ್ಯತೆಗಳು) (ಸಾಮಾನ್ಯತೆಗಳು) (ಸಾಮಾನ್ಯತೆಗಳು)</text>
+  <text key="ender.assets.file_links_forbidden">Linked files cannot be used to publish assets (ಇದನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಲು) ಬಳಸಲಾಗುತ್ತದೆ.</text>
+</translations>

@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "ويجب أن يكون مسار قاعدة الأصول طريقاً مطلقاً محلياً."
+ender.asset.invalid_version: "إصدار المورد غير صالح."
+ender.asset.invalid_path: "ويجب أن تكون طرق الأصول مسارات محلية نسبية."
+ender.asset.traversal: "مسار الأصول ممنوع."
+ender.assets.copy_failed: "لا يمكن نسخ الأصول."
+ender.assets.directory_create_failed: "ولا يمكن إيجاد وجهة الأصول."
+ender.assets.directory_links_forbidden: "ولا يمكن استخدام الأدلة المترابطة لنشر الأصول."
+ender.assets.file_links_forbidden: "ولا يمكن استخدام الملفات المترابطة لنشر الأصول."

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">دارڻ جي باس پاليس هڪ محلي مطلق URL پاليس آهي.</text>
+  <text key="ender.asset.invalid_version">معذور ورژن.</text>
+  <text key="ender.asset.invalid_path">مالن جي واٽن کي نسبتا مقامی واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان واٽن سان وا</text>
+  <text key="ender.asset.traversal">هن جي سفر جي واٽ حرام آهي.</text>
+  <text key="ender.assets.copy_failed">اُن جي مال کي کپي نه ڪيو ويندو.</text>
+  <text key="ender.assets.directory_create_failed">اُن جو مقصد پيدا نه ڪيو وڃي.</text>
+  <text key="ender.assets.directory_links_forbidden">متصل ریکارڈن کي مصنوعات جي نشر ڪرڻ لاء استعمال نه کیا جا سکتا.</text>
+  <text key="ender.assets.file_links_forbidden">متصل فائلن کي مصنوعات جي نشر ڪرڻ لاء استعمال نه کیا جا سکتا.</text>
+</translations>

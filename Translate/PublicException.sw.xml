@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Njia ya msingi ya mali lazima iwe njia kamili ya URL.</text>
+  <text key="ender.asset.invalid_version">Toleo la mali isiyohamishika.</text>
+  <text key="ender.asset.invalid_path">Njia za fedha lazima ziwe na mwelekeo wa ndani.</text>
+  <text key="ender.asset.traversal">Njia ya malipo ni marufuku.</text>
+  <text key="ender.assets.copy_failed">Mali haiwezi kunakiliwa.</text>
+  <text key="ender.assets.directory_create_failed">Hata hivyo, lengo la mradi huo halikuweza kufikiwa.</text>
+  <text key="ender.assets.directory_links_forbidden">Viungo vilivyounganishwa haviwezi kutumika kuchapisha mali.</text>
+  <text key="ender.assets.file_links_forbidden">Faili zilizounganishwa haziwezi kutumika kuchapisha mali.</text>
+</translations>

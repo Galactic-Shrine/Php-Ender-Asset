@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">La ruta a l&#x27; inici de la base ha de ser una ruta URL absoluta local.</text>
+  <text key="ender.asset.invalid_version">Versió de l&#x27; actiu no vàlida.</text>
+  <text key="ender.asset.invalid_path">Els camins d&#x27; inici han de ser camins locals relatius.</text>
+  <text key="ender.asset.traversal">Està prohibit el traversal dels camps.</text>
+  <text key="ender.assets.copy_failed">No s&#x27; ha pogut copiar l&#x27; actiu.</text>
+  <text key="ender.assets.directory_create_failed">No s&#x27; ha pogut crear el destí de l&#x27; actiu.</text>
+  <text key="ender.assets.directory_links_forbidden">Els directoris enllaçats no es poden usar per publicar actius.</text>
+  <text key="ender.assets.file_links_forbidden">No es poden usar fitxers enllaçats per publicar actius.</text>
+</translations>

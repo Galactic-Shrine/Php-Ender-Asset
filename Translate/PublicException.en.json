@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Asset base path must be a local absolute URL path.",
+  "ender.asset.invalid_version": "Invalid asset version.",
+  "ender.asset.invalid_path": "Asset paths must be relative local paths.",
+  "ender.asset.traversal": "Asset path traversal is forbidden.",
+  "ender.assets.copy_failed": "The asset could not be copied.",
+  "ender.assets.directory_create_failed": "The asset destination could not be created.",
+  "ender.assets.directory_links_forbidden": "Linked directories cannot be used to publish assets.",
+  "ender.assets.file_links_forbidden": "Linked files cannot be used to publish assets."
+}

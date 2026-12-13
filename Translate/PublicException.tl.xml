@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ang asset base path ay dapat isang lokal na absolute URL path.</text>
+  <text key="ender.asset.invalid_version">Hindi tanggap na bersyong asset.</text>
+  <text key="ender.asset.invalid_path">Ang mga landas sa asset ay dapat na relatibong lokal na mga landas.</text>
+  <text key="ender.asset.traversal">Ipinagbabawal ang pagtahak sa takdang landas.</text>
+  <text key="ender.assets.copy_failed">Ang asset ay hindi maaaring kopyahin.</text>
+  <text key="ender.assets.directory_create_failed">Ang mahalagang patutunguhan ay hindi maaaring gawin.</text>
+  <text key="ender.assets.directory_links_forbidden">Ang mga kaugnay na direktoryo ay hindi maaaring gamitin sa paglalathala ng mga aspeto.</text>
+  <text key="ender.assets.file_links_forbidden">Ang mga linked file ay hindi maaaring gamitin sa paglalathala ng mga asset.</text>
+</translations>

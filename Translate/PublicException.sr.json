@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Активна база пута мора бити локални апсолутни URL пута.",
+  "ender.asset.invalid_version": "Инвалидна верзија имовине.",
+  "ender.asset.invalid_path": "Активни путеви морају бити релативни локални путеви.",
+  "ender.asset.traversal": "Забрањено је путовање преко имовине.",
+  "ender.assets.copy_failed": "Актив се не може копирати.",
+  "ender.assets.directory_create_failed": "Циљ имовине није могао да се створи.",
+  "ender.assets.directory_links_forbidden": "Везани директоријуми се не могу користити за објављивање имовине.",
+  "ender.assets.file_links_forbidden": "Везане датотеке се не могу користити за објављивање имовине."
+}

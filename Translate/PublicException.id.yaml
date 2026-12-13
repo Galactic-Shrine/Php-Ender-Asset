@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Path basis asset harus berupa lokasi URL absolut lokal."
+ender.asset.invalid_version: "Versi aset tidak valid."
+ender.asset.invalid_path: "Path asset harus relatif lokal path."
+ender.asset.traversal: "Aset path traversal dilarang."
+ender.assets.copy_failed: "Aset tidak bisa disalin."
+ender.assets.directory_create_failed: "Tujuan aset tidak dapat dibuat."
+ender.assets.directory_links_forbidden: "Direktori terkait tidak dapat digunakan untuk mempublikasikan aset."
+ender.assets.file_links_forbidden: "Berkas terkait tidak dapat digunakan untuk mempublikasikan aset."

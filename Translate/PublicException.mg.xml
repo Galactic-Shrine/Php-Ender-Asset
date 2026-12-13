@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ny lalàn&#x27;ny fonosana dia tokony ho lalàn&#x27;ny tranonkala URL tsy manam-paharoa.</text>
+  <text key="ender.asset.invalid_version">Ny endriky ny tombontsoa tsy misy fahazoan-dalana.</text>
+  <text key="ender.asset.invalid_path">Ny lalana ara-dalàna dia tokony ho lalana ara-dalàna mifanaraka.</text>
+  <text key="ender.asset.traversal">Tsy voatery ny fidirana amin&#x27;ny alalan&#x27;ny lalana.</text>
+  <text key="ender.assets.copy_failed">Tsy azo atao ny mametra ny varotra.</text>
+  <text key="ender.assets.directory_create_failed">Tsy azo atao ny mamorona ny tanjona.</text>
+  <text key="ender.assets.directory_links_forbidden">Tsy azo ampiasaina amin&#x27;ny famolavolana ny fitaovana.</text>
+  <text key="ender.assets.file_links_forbidden">Ny rakitra mifandray dia tsy azo ampiasaina amin&#x27;ny famantarana ny fananana.</text>
+</translations>

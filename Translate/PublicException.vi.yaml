@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Đường dẫn cơ sở tài sản phải là đường dẫn URL tuyệt đối cục bộ."
+ender.asset.invalid_version: "Phiên bản tài sản không hợp lệ."
+ender.asset.invalid_path: "Những con đường tài sản phải là những con đường địa phương tương đối."
+ender.asset.traversal: "Con đường đi vòng quanh bị cấm."
+ender.assets.copy_failed: "Tài sản không thể sao chép."
+ender.assets.directory_create_failed: "Không thể tạo điểm đến tài sản."
+ender.assets.directory_links_forbidden: "Thư mục đã liên kết không thể được dùng để xuất bản tài sản."
+ender.assets.file_links_forbidden: "Không thể sử dụng tập tin đã liên kết để xuất bản tài sản."

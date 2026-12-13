@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "The asset base route must be a local absolute URL route.",
+  "ender.asset.invalid_version": "Invalid akụkụ version.",
+  "ender.asset.invalid_path": "The asset paths must be relative local paths.",
+  "ender.asset.traversal": "Ọzọkwa na-akwụ na-akwụ na-akwụ na-akwụ na-akwụ.",
+  "ender.assets.copy_failed": "The asset nwere ike ma ọ bụrụ na ị na-ekwu.",
+  "ender.assets.directory_create_failed": "Ọ dịghị ike na-akụ na-akụ na-akụ.",
+  "ender.assets.directory_links_forbidden": "N'ihi na ndị na-ekwu na-ekwu na ndị na-ekwu na-ekwu na-ekwu na-ekwu.",
+  "ender.assets.file_links_forbidden": "Ọ bụrụ na ị na-ekwu na-ekwu, ị nwere ike ịbụ ihe na-enye ihe na-ekwu."
+}

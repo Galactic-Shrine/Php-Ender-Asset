@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Встановити базовий шлях повинен бути локальним абсолютним кроком URL.</text>
+  <text key="ender.asset.invalid_version">Неточна версія активів.</text>
+  <text key="ender.asset.invalid_path">Шляхи активів повинні бути відносними локальними шляхами.</text>
+  <text key="ender.asset.traversal">Заборонено перехідний шлях.</text>
+  <text key="ender.assets.copy_failed">Не вдалося скопіювати актив.</text>
+  <text key="ender.assets.directory_create_failed">Не вдалося створити пункт призначення активу.</text>
+  <text key="ender.assets.directory_links_forbidden">Не можна використовувати для опублікування активів.</text>
+  <text key="ender.assets.file_links_forbidden">Не можна використовувати файли, щоб публікувати активи.</text>
+</translations>

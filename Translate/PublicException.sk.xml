@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Cesta základne aktív musí byť lokálna absolútna URL cesta.</text>
+  <text key="ender.asset.invalid_version">Neplatná verzia aktíva.</text>
+  <text key="ender.asset.invalid_path">Cesty s aktívami musia byť relatívnymi miestnymi cestami.</text>
+  <text key="ender.asset.traversal">Traverzálna cesta je zakázaná.</text>
+  <text key="ender.assets.copy_failed">Nepodarilo sa kopírovať aktívum.</text>
+  <text key="ender.assets.directory_create_failed">Destinácia majetku nemohla byť vytvorená.</text>
+  <text key="ender.assets.directory_links_forbidden">Prepojené adresáre sa nemôžu použiť na zverejňovanie majetku.</text>
+  <text key="ender.assets.file_links_forbidden">Prepojené súbory sa nemôžu použiť na zverejňovanie aktív.</text>
+</translations>

@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Asiya bazası yolu yerli müsabiqə məlumat yolu olmalıdır.",
+  "ender.asset.invalid_version": "Invalid aktiv versiyası.",
+  "ender.asset.invalid_path": "Korporativ yolların müxtəlif yerli yolları olmalıdır.",
+  "ender.asset.traversal": "Yadda saxla",
+  "ender.assets.copy_failed": "Ətraflı kopyalaya bilər.",
+  "ender.assets.directory_create_failed": "Xüsusi yer yaradılmış deyil.",
+  "ender.assets.directory_links_forbidden": "Linked direktorlar aktivlər yayımlamaq üçün istifadə edilməz.",
+  "ender.assets.file_links_forbidden": "Linked faylları aktivlər yayımlamaq üçün istifadə edilməz."
+}

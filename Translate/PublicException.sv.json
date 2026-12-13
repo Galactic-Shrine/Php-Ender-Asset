@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Tillgångsbasväg måste vara en lokal absolut URL-bana.",
+  "ender.asset.invalid_version": "Ogiltig tillgångsversion.",
+  "ender.asset.invalid_path": "Tillgångsvägar måste vara relativa lokala vägar.",
+  "ender.asset.traversal": "Asset path traversal är förbjuden.",
+  "ender.assets.copy_failed": "Tillgången kunde inte kopieras.",
+  "ender.assets.directory_create_failed": "Tillgångsdestinationen kunde inte skapas.",
+  "ender.assets.directory_links_forbidden": "Länkade kataloger kan inte användas för att publicera tillgångar.",
+  "ender.assets.file_links_forbidden": "Länkade filer kan inte användas för att publicera tillgångar."
+}

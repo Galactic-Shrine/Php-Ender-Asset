@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Le chemin de base des ressources doit être un chemin d’URL absolu local.</text>
+  <text key="ender.asset.invalid_version">La version de la ressource est invalide.</text>
+  <text key="ender.asset.invalid_path">Les chemins de ressources doivent être relatifs et locaux.</text>
+  <text key="ender.asset.traversal">Un chemin de ressource ne peut pas remonter dans l’arborescence.</text>
+  <text key="ender.assets.copy_failed">La ressource n’a pas pu être copiée.</text>
+  <text key="ender.assets.directory_create_failed">La destination des ressources n’a pas pu être créée.</text>
+  <text key="ender.assets.directory_links_forbidden">Les répertoires liés ne peuvent pas servir à publier les ressources.</text>
+  <text key="ender.assets.file_links_forbidden">Les fichiers liés ne peuvent pas servir à publier les ressources.</text>
+</translations>

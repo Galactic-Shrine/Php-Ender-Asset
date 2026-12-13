@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "アセットベースパスは、ローカルの絶対URLパスでなければなりません。",
+  "ender.asset.invalid_version": "無効なアセットバージョン。",
+  "ender.asset.invalid_path": "アセットパスは、相対的なローカルパスでなければなりません。",
+  "ender.asset.traversal": "資産パス横断は禁止されています。",
+  "ender.assets.copy_failed": "資産はコピーできませんでした。",
+  "ender.assets.directory_create_failed": "資産先は作成できませんでした。",
+  "ender.assets.directory_links_forbidden": "リンクされたディレクトリは、アセットを公開することができません。",
+  "ender.assets.file_links_forbidden": "リンクされたファイルは、アセットを公開することができません。"
+}

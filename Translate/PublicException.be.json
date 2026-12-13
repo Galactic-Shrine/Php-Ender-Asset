@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Асноўны шлях актыву павінна быць локальным абсалютным URL шляхам.",
+  "ender.asset.invalid_version": "Вынікі пошуку - Invalid Asset Version.",
+  "ender.asset.invalid_path": "Актыўныя шляхі павінны быць рэлатыўнымі локальнымі шляхамі.",
+  "ender.asset.traversal": "Забяспечаны маршрут пераход.",
+  "ender.assets.copy_failed": "Актывы не могуць быць перапісаныя.",
+  "ender.assets.directory_create_failed": "Медыцынскія сродкі не могуць быць створаны.",
+  "ender.assets.directory_links_forbidden": "Заявы і абмоўкі пра абмежаванне адказнасці",
+  "ender.assets.file_links_forbidden": "Заявы і абмоўкі пра абмежаванне адказнасці"
+}

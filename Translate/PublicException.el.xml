@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Η βασική διαδρομή περιουσιακών στοιχείων πρέπει να είναι μια τοπική απόλυτη διαδρομή URL.</text>
+  <text key="ender.asset.invalid_version">Μη έγκυρη έκδοση περιουσιακού στοιχείου.</text>
+  <text key="ender.asset.invalid_path">Οι διαδρομές των περιουσιακών στοιχείων πρέπει να είναι σχετικές τοπικές διαδρομές.</text>
+  <text key="ender.asset.traversal">Το μονοπάτι των περιουσιακών στοιχείων είναι απαγορευμένο.</text>
+  <text key="ender.assets.copy_failed">Το περιουσιακό στοιχείο δεν μπόρεσε να αντιγραφεί.</text>
+  <text key="ender.assets.directory_create_failed">Ο προορισμός του περιουσιακού στοιχείου δεν μπόρεσε να δημιουργηθεί.</text>
+  <text key="ender.assets.directory_links_forbidden">Οι συνδεδεμένοι κατάλογοι δεν μπορούν να χρησιμοποιηθούν για τη δημοσίευση περιουσιακών στοιχείων.</text>
+  <text key="ender.assets.file_links_forbidden">Τα συνδεδεμένα αρχεία δεν μπορούν να χρησιμοποιηθούν για τη δημοσίευση περιουσιακών στοιχείων.</text>
+</translations>

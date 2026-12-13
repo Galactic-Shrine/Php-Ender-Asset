@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "La patz de base d'actius pòt èsser una patz d'URL absoluta local."
+ender.asset.invalid_version: "version de l'accion invalid."
+ender.asset.invalid_path: "Los camins d'actius pòdon èsser relativament locals."
+ender.asset.traversal: "Lo pas d'accion es prohibit."
+ender.assets.copy_failed: "Lo patrimòni es pas copiat."
+ender.assets.directory_create_failed: "La destinacion de l'accion es pas creada."
+ender.assets.directory_links_forbidden: "Las directorias vinculadas pòdon pas èsser utilizadas per publicar d'actius."
+ender.assets.file_links_forbidden: "Los fichièrs connectats pòdon pas èsser utilizats per publicar los actius."

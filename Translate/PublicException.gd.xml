@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Tha an asset base paths a tha an absolute URL paths.</text>
+  <text key="ender.asset.invalid_version">Tha an asset version.</text>
+  <text key="ender.asset.invalid_path">Tha an-sear a tha an-sear a tha an-sear a tha an-sear.</text>
+  <text key="ender.asset.traversal">Tha e Prohibition a tha an Passage Trail.</text>
+  <text key="ender.assets.copy_failed">Tha i a dèanamh copies.</text>
+  <text key="ender.assets.directory_create_failed">Tha an asset a tha iad fìor.</text>
+  <text key="ender.assets.directory_links_forbidden">Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè.</text>
+  <text key="ender.assets.file_links_forbidden">Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè.</text>
+</translations>

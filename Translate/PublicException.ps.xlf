@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ps" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>د اسټیټ بیس پړاو باید د محلي مطلق URL پړاو ده.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Invalid اسټیټ نسخه.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>د اموال پړاو باید د نسبی محلي پړاو دي.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>د اموال پړاو د عبور ممنوعه ده.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>د اموال کولی شي نه شي.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>د داريو د مقصد جوړ شوی نه دی.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>د متصل د کټریالونه کولای شي د اموال نشر لپاره کارول نه شي.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>د متصل فائلونه د اموال نشر لپاره کارول نه شي.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

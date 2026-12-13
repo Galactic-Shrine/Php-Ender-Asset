@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Asset-bazpado devas esti loka absoluta URL pado.",
+  "ender.asset.invalid_version": "Invalida aktiva versio.",
+  "ender.asset.invalid_path": "Asset padoj devas esti relativaj lokaj vojoj.",
+  "ender.asset.traversal": "Asset pado krucas estas malpermesita.",
+  "ender.assets.copy_failed": "La aktivaĵo ne povus esti kopiita.",
+  "ender.assets.directory_create_failed": "La aktiva destino ne povus esti kreita.",
+  "ender.assets.directory_links_forbidden": "Ligitaj adresaroj ne povas esti uzitaj por publikigi aktivaĵojn.",
+  "ender.assets.file_links_forbidden": "Ligitaj dosieroj ne povas esti uzitaj por publikigi aktivaĵojn."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Jalur basis Aset harus berupa jalur URL absolut lokal.</text>
+  <text key="ender.asset.invalid_version">Versi aset aset tak sah.</text>
+  <text key="ender.asset.invalid_path">Jalur Aset OFANTA harus merupakan jalur lokal yang relatif.</text>
+  <text key="ender.asset.traversal">Jalur Aset traversal tidak dilarang.</text>
+  <text key="ender.assets.copy_failed">Aset itu tidak bisa disalin.</text>
+  <text key="ender.assets.directory_create_failed">Tujuan aset tidak dapat dibuat.</text>
+  <text key="ender.assets.directory_links_forbidden">Direktori linked tidak dapat digunakan untuk menerbitkan aset.</text>
+  <text key="ender.assets.file_links_forbidden">Berkas terpaut tidak dapat digunakan untuk menerbitkan aset.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.asset.invalid_version">Цитата килтереү индексы.</text>
+  <text key="ender.asset.invalid_path">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.asset.traversal">Цитата килтереү индексы индексы индексы индексы индексы.</text>
+  <text key="ender.assets.copy_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.assets.directory_create_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.assets.directory_links_forbidden">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.assets.file_links_forbidden">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

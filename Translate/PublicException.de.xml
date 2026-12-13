@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Der Asset-Basispfad muss ein lokaler absoluter URL-Pfad sein.</text>
+  <text key="ender.asset.invalid_version">Version ungültiger Assets.</text>
+  <text key="ender.asset.invalid_path">Asset Paths müssen relative lokale Pfade sein.</text>
+  <text key="ender.asset.traversal">Asset Path Traversal ist verboten.</text>
+  <text key="ender.assets.copy_failed">Das Asset konnte nicht kopiert werden.</text>
+  <text key="ender.assets.directory_create_failed">Der Asset-Zielort konnte nicht erstellt werden.</text>
+  <text key="ender.assets.directory_links_forbidden">Verlinkte Verzeichnisse können nicht zur Veröffentlichung von Assets verwendet werden.</text>
+  <text key="ender.assets.file_links_forbidden">Verknüpfte Dateien können nicht zum Veröffentlichen von Assets verwendet werden.</text>
+</translations>

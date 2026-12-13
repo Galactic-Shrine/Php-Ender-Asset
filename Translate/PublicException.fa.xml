@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">مسیر پایه دارایی باید یک مسیر URL مطلق محلی باشد.</text>
+  <text key="ender.asset.invalid_version">نسخه دارایی Invalid</text>
+  <text key="ender.asset.invalid_path">مسیر دارایی باید مسیرهای محلی نسبی باشد.</text>
+  <text key="ender.asset.traversal">راه فرار از دارایی ممنوع است.</text>
+  <text key="ender.assets.copy_failed">این دارایی را نمی توان کپی کرد.</text>
+  <text key="ender.assets.directory_create_failed">مقصد دارایی نمی تواند ایجاد شود.</text>
+  <text key="ender.assets.directory_links_forbidden">دایرکتوری های لینک شده را نمی توان برای انتشار دارایی ها استفاده کرد.</text>
+  <text key="ender.assets.file_links_forbidden">فایل های مرتبط را نمی توان برای انتشار دارایی ها استفاده کرد.</text>
+</translations>

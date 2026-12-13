@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "נתיב בסיס נכסים חייב להיות דרך כתובת URL מקורית מקומית."
+ender.asset.invalid_version: "גרסה של נכסים לא חוקיים"
+ender.asset.invalid_path: "נתיבי נכסים חייבים להיות מסלולים מקומיים יחסית."
+ender.asset.traversal: "מסלול נכסים אסור."
+ender.assets.copy_failed: "לא ניתן להעתיק את הנכס."
+ender.assets.directory_create_failed: "לא ניתן ליצור את יעד הנכס."
+ender.assets.directory_links_forbidden: "לא ניתן להשתמש בספריות מקושרות כדי לפרסם נכסים."
+ender.assets.file_links_forbidden: "קבצים מקושרים לא ניתן להשתמש כדי לפרסם נכסים."

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset base way ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.asset.invalid_path">Buli Buli Buli Buli Buli Buli Buli</text>
+  <text key="ender.asset.traversal">Buli Buli Buli Buli Buli Buli</text>
+  <text key="ender.assets.copy_failed">Akhawunti ayakabisa.</text>
+  <text key="ender.assets.directory_create_failed">Akita ama ama ama ama ama ama ama ama.</text>
+  <text key="ender.assets.directory_links_forbidden">Inyanikadiya, inyanikadiya, inyanikadiya, inyanikadiya</text>
+  <text key="ender.assets.file_links_forbidden">Inyanye ku ku ku ku ku.</text>
+</translations>

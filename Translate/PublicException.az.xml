@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asiya bazası yolu yerli müsabiqə məlumat yolu olmalıdır.</text>
+  <text key="ender.asset.invalid_version">Invalid aktiv versiyası.</text>
+  <text key="ender.asset.invalid_path">Korporativ yolların müxtəlif yerli yolları olmalıdır.</text>
+  <text key="ender.asset.traversal">Yadda saxla</text>
+  <text key="ender.assets.copy_failed">Ətraflı kopyalaya bilər.</text>
+  <text key="ender.assets.directory_create_failed">Xüsusi yer yaradılmış deyil.</text>
+  <text key="ender.assets.directory_links_forbidden">Linked direktorlar aktivlər yayımlamaq üçün istifadə edilməz.</text>
+  <text key="ender.assets.file_links_forbidden">Linked faylları aktivlər yayımlamaq üçün istifadə edilməz.</text>
+</translations>

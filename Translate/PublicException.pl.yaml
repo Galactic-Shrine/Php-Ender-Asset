@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Ścieżka bazowa aktywów musi być lokalną ścieżką bezwzględnego adresu URL."
+ender.asset.invalid_version: "Nieprawidłowa wersja aktywów."
+ender.asset.invalid_path: "Ścieżki aktywów muszą być względnymi ścieżkami lokalnymi."
+ender.asset.traversal: "Trajektoria aktywów jest zabroniona."
+ender.assets.copy_failed: "Nie można było skopiować składnika aktywów."
+ender.assets.directory_create_failed: "Nie można było utworzyć miejsca przeznaczenia aktywów."
+ender.assets.directory_links_forbidden: "Połączone katalogi nie mogą być wykorzystywane do publikowania aktywów."
+ender.assets.file_links_forbidden: "Powiązane pliki nie mogą być wykorzystywane do publikowania aktywów."

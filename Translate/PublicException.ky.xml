@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Активдердин базалык жолу жергиликтүү абсолюттук URL жолу болушу керек.</text>
+  <text key="ender.asset.invalid_version">Инвалиддик активдин версиясы.</text>
+  <text key="ender.asset.invalid_path">Активдердин жолдору салыштырмалуу жергиликтүү жолдор болушу керек.</text>
+  <text key="ender.asset.traversal">Активдердин жолун кесип өтүүгө тыюу салынат.</text>
+  <text key="ender.assets.copy_failed">Активди көчүрүүгө мүмкүн эмес болчу.</text>
+  <text key="ender.assets.directory_create_failed">Активдин багытын түзүү мүмкүн эмес болчу.</text>
+  <text key="ender.assets.directory_links_forbidden">Байланыштуу каталогдорду активдерди жарыялоо үчүн колдонсо болбойт.</text>
+  <text key="ender.assets.file_links_forbidden">Байланыштуу файлдар активдерди жарыялоо үчүн колдонулбайт.</text>
+</translations>

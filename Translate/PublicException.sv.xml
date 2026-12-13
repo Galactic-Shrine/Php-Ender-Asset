@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Tillgångsbasväg måste vara en lokal absolut URL-bana.</text>
+  <text key="ender.asset.invalid_version">Ogiltig tillgångsversion.</text>
+  <text key="ender.asset.invalid_path">Tillgångsvägar måste vara relativa lokala vägar.</text>
+  <text key="ender.asset.traversal">Asset path traversal är förbjuden.</text>
+  <text key="ender.assets.copy_failed">Tillgången kunde inte kopieras.</text>
+  <text key="ender.assets.directory_create_failed">Tillgångsdestinationen kunde inte skapas.</text>
+  <text key="ender.assets.directory_links_forbidden">Länkade kataloger kan inte användas för att publicera tillgångar.</text>
+  <text key="ender.assets.file_links_forbidden">Länkade filer kan inte användas för att publicera tillgångar.</text>
+</translations>

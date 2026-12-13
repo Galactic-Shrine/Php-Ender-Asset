@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Vara baaskoht peab olema kohalik absoluutne URL- i asukoht.</text>
+  <text key="ender.asset.invalid_version">Vigane varade versioon.</text>
+  <text key="ender.asset.invalid_path">Varade rajad peavad olema suhtelised kohalikud teed.</text>
+  <text key="ender.asset.traversal">Varatee läbimine on keelatud.</text>
+  <text key="ender.assets.copy_failed">Vara ei olnud võimalik kopeerida.</text>
+  <text key="ender.assets.directory_create_failed">Varade sihtkohta ei olnud võimalik luua.</text>
+  <text key="ender.assets.directory_links_forbidden">Seotud katalooge ei saa kasutada varade avaldamiseks.</text>
+  <text key="ender.assets.file_links_forbidden">Seotud faile ei saa kasutada varade avaldamiseks.</text>
+</translations>

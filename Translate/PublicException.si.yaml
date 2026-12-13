@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ ප්රමාණ."
+ender.asset.invalid_version: "අසාධාරණ වටිනාකමක් versions"
+ender.asset.invalid_path: "ප්රමාණ මාර්ගයන් සැබෑ ප්රමාණ ප්රමාණ මාර්ගයන් විය යුතුය."
+ender.asset.traversal: "වෘත්තීය මාර්ගයේ ප්රවාහන තහනම් වේ."
+ender.assets.copy_failed: "සීමාව kopy කරන්න බැරි වුණා."
+ender.assets.directory_create_failed: "ආදායම ඉලක්කය නිර්මාණය කළ නොහැකි විය."
+ender.assets.directory_links_forbidden: "සබැඳෙන ලියාපදිතයන් සැබෑ දේපල ප් රකාශ කිරීම සඳහා භාවිතා නොකළ හැකිය."
+ender.assets.file_links_forbidden: "සබැඳෙන පද්ධති ප් රවෘත්ති කිරීම සඳහා භාවිතා නොකළ හැකිය."

@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "संपत्ती आधार मार्ग एक स्थानीय पूर्ण URL मार्ग असणे आवश्यक आहे."
+ender.asset.invalid_version: "अस्थिर संपत्ती संकल्पना."
+ender.asset.invalid_path: "संपत्ती मार्ग सापेक्ष स्थानिक मार्ग असतील."
+ender.asset.traversal: "अस्तित्वात अस्तित्वात अस्तित्वात अस्तित्वात अस्तित्वात अस्तित्वात अस्तित्वात आहे."
+ender.assets.copy_failed: "संपत्ती कॉपी करू शकत नाही."
+ender.assets.directory_create_failed: "संपत्तीचा उद्देश निर्माण होऊ शकत नाही."
+ender.assets.directory_links_forbidden: "संबंधित निर्देशिकांना संपत्ती प्रकाशित करण्यासाठी वापरले जाऊ शकत नाही."
+ender.assets.file_links_forbidden: "लिंक केलेले फ़ाइलें संपत्ती प्रकाशित करण्यासाठी वापरू शकत नाही."

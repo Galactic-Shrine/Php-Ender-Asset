@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Calea de bază a activelor trebuie să fie o cale URL locală absolută.",
+  "ender.asset.invalid_version": "Versiunea nevalidă a activelor.",
+  "ender.asset.invalid_path": "Căile de acces trebuie să fie căi locale relative.",
+  "ender.asset.traversal": "Calea de activ traversal este interzisă.",
+  "ender.assets.copy_failed": "Activul nu a putut fi copiat.",
+  "ender.assets.directory_create_failed": "Destinaţia activului nu a putut fi creată.",
+  "ender.assets.directory_links_forbidden": "Dosarele conectate nu pot fi utilizate pentru publicarea activelor.",
+  "ender.assets.file_links_forbidden": "Fișierele conectate nu pot fi utilizate pentru publicarea activelor."
+}

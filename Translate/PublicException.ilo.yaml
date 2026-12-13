@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Ti laluan a base a aset ket maysa a lugar a URL a lugar."
+ender.asset.invalid_version: "Agbiruk iti Invalid Asset."
+ender.asset.invalid_path: "Ti nasurok a nasurok a nasurok a nasurok a nasurok a nasurok a nasurok."
+ender.asset.traversal: "Agtawenak idi iti prohibition."
+ender.assets.copy_failed: "Ti aksidente ket saan a kopio."
+ender.assets.directory_create_failed: "Ti objekto ket addaan iti objekto ket addaan iti objekto."
+ender.assets.directory_links_forbidden: "Ti direktoriya ket saan a mangay-ay iti panangikeddeng ti aktivio."
+ender.assets.file_links_forbidden: "Ti linked file ket saan a kas iti publish a assets."

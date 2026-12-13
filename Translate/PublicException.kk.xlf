@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Қандай-қаттылық баспалық маршрут үшін еңбегі URL маршрут бар.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Ауыздан бір-бірімен бір-бірімен бір-бірімен бір.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Қандай-ақ, жиындық маршруттер бір-бірімен жиындық маршруттер бар.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Ауыздан шығыстардың аяқталуының аяқталуының аяқталуының аяқталуы.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Ауыздан бір-бірінен копиясы не айтылады.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>Ауыздан бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Қандай-қаттылықтар қағидалардан басқа да қағидалардан қағидалардан қағидалардан қағидалардан қағидалардан қағидалардан қағидалар.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Ауыз іші шырышты қабығы шырышты қабығы шырышты қабығы.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

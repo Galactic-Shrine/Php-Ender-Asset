@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "यस क्षेत्रको एक पूर्ण URL मार्ग हो ।"
+ender.asset.invalid_version: "अस्थायी संस्करण हो ।"
+ender.asset.invalid_path: "यस क्षेत्रका सम्पत्ति र स्थानीय क्षेत्रका सम्पत्तिको सन्दर्भ हो ।"
+ender.asset.traversal: "अधिग्रहण र पारगमनको रास्ता निषिद्ध छ ।"
+ender.assets.copy_failed: "यो मूल्यको प्रतिलिपि नै हो ।"
+ender.assets.directory_create_failed: "त्यही नै मूल्य निर्धारित गर्न सकेको छैन ।"
+ender.assets.directory_links_forbidden: "पुस्तकालय हुनुभन्दा महत्त्वपूर्ण पक्ष हो– त्यहाँ उत्कृष्ट पुस्तक उपलब्ध हुनु ।"
+ender.assets.file_links_forbidden: "फाइल लिनुपरेको नै फाइल लिनुपरेको छैन ।"

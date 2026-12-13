@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="af" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Die asset base pad moet &#x27;n plaaslike absolute URL pad wees.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Invalid asset versie.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Die asset pads moet relatiewe plaaslike pads wees.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Die asset pad traversal is verboden.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Die aktiwite kan nie kopieer word nie.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>Die bestemming van die aktiwiteit kon nie gemaak word nie.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Verbindende direktories kan nie gebruik word om activa te publiseer nie.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Verbindings kan nie gebruik word om aktiwite te publiseer nie.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

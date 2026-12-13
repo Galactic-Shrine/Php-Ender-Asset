@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Aktibo-oinarriaren bide-izenak URL absolutu lokal bat izan behar du."
+ender.asset.invalid_version: "Aktiboaren bertsio baliogabea."
+ender.asset.invalid_path: "Aktiboen bideek tokiko bide erlatiboak izan behar dute."
+ender.asset.traversal: "Bidegurutze aktiboa debekatuta dago."
+ender.assets.copy_failed: "Aktiboa ezin izan da kopiatu."
+ender.assets.directory_create_failed: "Ezin izan da aktiboen helburua sortu."
+ender.assets.directory_links_forbidden: "Estekatutako direktorioak ezin dira erabili aktiboak argitaratzeko."
+ender.assets.file_links_forbidden: "Estekatutako fitxategiak ezin dira erabili aktiboak argitaratzeko."

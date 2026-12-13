@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Базовият маршрут на активите трябва да бъде местен абсолютен URL път."
+ender.asset.invalid_version: "Невалидна версия на актив."
+ender.asset.invalid_path: "Пътищата на активите трябва да са относителни местни пътища."
+ender.asset.traversal: "Пътят на активите е забранен."
+ender.assets.copy_failed: "Агентът не може да бъде копиран."
+ender.assets.directory_create_failed: "Целта на актива не може да бъде създадена."
+ender.assets.directory_links_forbidden: "Свързаните директории не могат да бъдат използвани за публикуване на активи."
+ender.assets.file_links_forbidden: "Свързаните файлове не могат да бъдат използвани за публикуване на активи."

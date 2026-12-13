@@ -1,0 +1,9 @@
+{
+  "ender.asset.invalid_base": "Asset Basic Route ne da wani lokalin abokan URL.",
+  "ender.asset.invalid_path": "Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar",
+  "ender.asset.traversal": "Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar",
+  "ender.assets.copy_failed": "The asset zai iya sauke.",
+  "ender.assets.directory_create_failed": "The asset destination zai iya sa'a.",
+  "ender.assets.directory_links_forbidden": "Sauke kafi ne ka iya amfani da kayayyakin.",
+  "ender.assets.file_links_forbidden": "Sauke filen za ka iya amfani da amfani da kayayyakin."
+}

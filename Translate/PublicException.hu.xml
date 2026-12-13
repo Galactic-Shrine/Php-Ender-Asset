@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Az eszközalap-pályának helyi abszolút URL-útvonalnak kell lennie.</text>
+  <text key="ender.asset.invalid_version">Érvénytelen eszközváltozat.</text>
+  <text key="ender.asset.invalid_path">Az eszközpályáknak viszonylagos helyi útvonalaknak kell lenniük.</text>
+  <text key="ender.asset.traversal">Az eszköz útkereszteződése tilos.</text>
+  <text key="ender.assets.copy_failed">Az eszközt nem lehetett lemásolni.</text>
+  <text key="ender.assets.directory_create_failed">Az eszköz rendeltetési helyét nem lehetett létrehozni.</text>
+  <text key="ender.assets.directory_links_forbidden">A kapcsolódó könyvtárakat nem lehet eszközök közzétételére használni.</text>
+  <text key="ender.assets.file_links_forbidden">A kapcsolódó fájlokat nem lehet eszközök közzétételére használni.</text>
+</translations>

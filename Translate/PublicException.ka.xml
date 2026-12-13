@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset Base Path-ის გამოყენებით უნდა იყოს საინტერესო URL Path-ის გამოყენებით.</text>
+  <text key="ender.asset.invalid_version">Invalid Asset-ის გამოყენებით რამდენიმე პერსონაჟი.</text>
+  <text key="ender.asset.invalid_path">საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო</text>
+  <text key="ender.asset.traversal">ბრალდებულების გარეშე ბრალდებულების გარეშე ბრალდებულების გარეშე.</text>
+  <text key="ender.assets.copy_failed">არასოდეს შეგიძლიათ ჩამოტვირთოთ ტექნოლოგიური ტექნოლოგიები.</text>
+  <text key="ender.assets.directory_create_failed">პროექტის გამოცდილება არასოდეს შეუძლია.</text>
+  <text key="ender.assets.directory_links_forbidden">Linked directories cannot be used to publish assets (რუსთავი რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია).</text>
+  <text key="ender.assets.file_links_forbidden">Linked files cannot be used to publish assets (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+</translations>

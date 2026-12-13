@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Az eszközalap-pályának helyi abszolút URL-útvonalnak kell lennie.",
+  "ender.asset.invalid_version": "Érvénytelen eszközváltozat.",
+  "ender.asset.invalid_path": "Az eszközpályáknak viszonylagos helyi útvonalaknak kell lenniük.",
+  "ender.asset.traversal": "Az eszköz útkereszteződése tilos.",
+  "ender.assets.copy_failed": "Az eszközt nem lehetett lemásolni.",
+  "ender.assets.directory_create_failed": "Az eszköz rendeltetési helyét nem lehetett létrehozni.",
+  "ender.assets.directory_links_forbidden": "A kapcsolódó könyvtárakat nem lehet eszközök közzétételére használni.",
+  "ender.assets.file_links_forbidden": "A kapcsolódó fájlokat nem lehet eszközök közzétételére használni."
+}

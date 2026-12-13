@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Mae&#x27;r llwysau o&#x27;r cwsmeriaid yn cael eu llwysau o&#x27;r cwsmeriaid o&#x27;r cwsmeriaid.</text>
+  <text key="ender.asset.invalid_version">Yn dangos yn dangos yn dangos yn dangos yn dangos.</text>
+  <text key="ender.asset.invalid_path">Mae&#x27;r llwyf yn cael ei ddefnyddio yn y llwyf yn y llwyf yn y llwyf yn y llwyf yn y llwyf.</text>
+  <text key="ender.asset.traversal">Mae&#x27;r tragedion o&#x27;r tragedion o&#x27;r tragedion o&#x27;r tragedion yn prohibid.</text>
+  <text key="ender.assets.copy_failed">Mae&#x27;r cwsmeriaid yn cael ei cael ei ddefnyddio.</text>
+  <text key="ender.assets.directory_create_failed">Mae&#x27;r cwsmeriaid yn cael ei wneud.</text>
+  <text key="ender.assets.directory_links_forbidden">Mae&#x27;r ffatri yn cael ei ddefnyddio i&#x27;r ffatri yn cael ei ffatri.</text>
+  <text key="ender.assets.file_links_forbidden">Mae ffeil yn cael ei ddefnyddio i&#x27;r ffeil yn cael ei ddefnyddio i&#x27;r ffeil yn cael ei ddefnyddio.</text>
+</translations>

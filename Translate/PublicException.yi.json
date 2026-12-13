@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "ערקט בסיס פּערער איז אַ מקומי אַ אקלייקט URL פּער.",
+  "ender.asset.invalid_version": "ער האט ער ער האט ער ער ער ער.",
+  "ender.asset.invalid_path": "ערקט דרכים חייבים להיות יחסי מקומי דרכים.",
+  "ender.asset.traversal": "ער האט ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער",
+  "ender.assets.copy_failed": "אין די רכוש יכול להיות עותק.",
+  "ender.assets.directory_create_failed": "אין די מטבע האט געגרינד.",
+  "ender.assets.directory_links_forbidden": "די רייַבן רייַבן אינך נוצן לייַבן רייַבן רייַבן.",
+  "ender.assets.file_links_forbidden": "אין די קבצים זענען אפעלן צו פרסום נכסים."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ní mór cosán bonn sócmhainní a bheith ina cosán URL áitiúil iomlán.</text>
+  <text key="ender.asset.invalid_version">Leagan sócmhainní luachmhar.</text>
+  <text key="ender.asset.invalid_path">Ní mór do chosáin sócmhainní a bheith cosáin áitiúla coibhneasta.</text>
+  <text key="ender.asset.traversal">Tá traversal cosán sócmhainní forbidden.</text>
+  <text key="ender.assets.copy_failed">Níorbh fhéidir an tsócmhainn a chóipeáil.</text>
+  <text key="ender.assets.directory_create_failed">Ní fhéadfaí an ceann scríbe sócmhainní a chruthú.</text>
+  <text key="ender.assets.directory_links_forbidden">Ní féidir stiúrthóireachtaí Nasctha a úsáid chun sócmhainní a fhoilsiú.</text>
+  <text key="ender.assets.file_links_forbidden">Ní féidir comhaid Nasctha a úsáid chun sócmhainní a fhoilsiú.</text>
+</translations>

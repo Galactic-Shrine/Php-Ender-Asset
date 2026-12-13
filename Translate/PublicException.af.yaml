@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Die asset base pad moet 'n plaaslike absolute URL pad wees."
+ender.asset.invalid_version: "Invalid asset versie."
+ender.asset.invalid_path: "Die asset pads moet relatiewe plaaslike pads wees."
+ender.asset.traversal: "Die asset pad traversal is verboden."
+ender.assets.copy_failed: "Die aktiwite kan nie kopieer word nie."
+ender.assets.directory_create_failed: "Die bestemming van die aktiwiteit kon nie gemaak word nie."
+ender.assets.directory_links_forbidden: "Verbindende direktories kan nie gebruik word om activa te publiseer nie."
+ender.assets.file_links_forbidden: "Verbindings kan nie gebruik word om aktiwite te publiseer nie."

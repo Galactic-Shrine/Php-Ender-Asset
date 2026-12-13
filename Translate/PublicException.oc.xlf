@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="oc" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>La patz de base d&#x27;actius pòt èsser una patz d&#x27;URL absoluta local.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>version de l&#x27;accion invalid.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Los camins d&#x27;actius pòdon èsser relativament locals.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Lo pas d&#x27;accion es prohibit.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Lo patrimòni es pas copiat.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>La destinacion de l&#x27;accion es pas creada.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Las directorias vinculadas pòdon pas èsser utilizadas per publicar d&#x27;actius.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Los fichièrs connectats pòdon pas èsser utilizats per publicar los actius.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

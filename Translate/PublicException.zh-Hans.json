@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "资产基础路径必须是本地绝对的 URL 路径。",
+  "ender.asset.invalid_version": "无效的资产版本。",
+  "ender.asset.invalid_path": "资产路径必须是相对的本地路径.",
+  "ender.asset.traversal": "禁止资产过道。",
+  "ender.assets.copy_failed": "无法复制该资产。",
+  "ender.assets.directory_create_failed": "无法创建资产目的地。",
+  "ender.assets.directory_links_forbidden": "链接目录不能用于发布资产。",
+  "ender.assets.file_links_forbidden": "链接的文件不能用于发布资产。"
+}

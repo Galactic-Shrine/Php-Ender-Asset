@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Aset Base راستے کو ایک مقامی مکمل طور پر ایک راستہ ہونا ضروری ہے."
+ender.asset.invalid_version: "غیر متصل سرمایہ کاری ورژن میں."
+ender.asset.invalid_path: "اس طرح کے راستے نسبتاً مقامی راستے ہونا ضروری ہے۔"
+ender.asset.traversal: "اسسیٹ راہداری کو حرام قرار دیا گیا ہے۔"
+ender.assets.copy_failed: "سرمایہ کاری کو نقل نہیں کیا جا سکتا تھا۔"
+ender.assets.directory_create_failed: "سرمایہ کاری کی منزل پیدا نہیں ہو سکی۔"
+ender.assets.directory_links_forbidden: "لنکڈ ڈائریکٹرز کو سرمایہ کاری کی اشاعت کے لیے استعمال نہیں کیا جا سکتا۔"
+ender.assets.file_links_forbidden: "مالیہ کی اشاعت کے لیے لنکڈ فائلیں استعمال نہیں کی جا سکتی۔"

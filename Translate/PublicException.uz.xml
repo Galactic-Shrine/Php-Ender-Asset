@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Birlik baz yollar bir lokal mutlak URL yollar olmalıdır.</text>
+  <text key="ender.asset.invalid_path">Masiqlik yollar relativ lokal yollar olmalıdır.</text>
+  <text key="ender.asset.traversal">U&#x27;qotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni.</text>
+  <text key="ender.assets.copy_failed">Bu aktivni kopyadi olamaz.</text>
+  <text key="ender.assets.directory_create_failed">Birlik bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.assets.directory_links_forbidden">Bağlanan kataloglar bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.assets.file_links_forbidden">Bağlanan fillar aktivlar yayınlamaz.</text>
+</translations>

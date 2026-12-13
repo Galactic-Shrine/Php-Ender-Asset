@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "turto bazės kelias turi būti vietos absoliutusis URL kelias.",
+  "ender.asset.invalid_version": "Bloga turto versija.",
+  "ender.asset.invalid_path": "turto keliai turi būti susiję su vietiniais keliais.",
+  "ender.asset.traversal": "Draudžiama keliauti turto keliu.",
+  "ender.assets.copy_failed": "turto neįmanoma nukopijuoti.",
+  "ender.assets.directory_create_failed": "turto paskirties vietos nebuvo galima sukurti.",
+  "ender.assets.directory_links_forbidden": "Prijungtų katalogų negalima naudoti turtui skelbti.",
+  "ender.assets.file_links_forbidden": "Sujungtos bylos negali būti naudojamos turtui skelbti."
+}

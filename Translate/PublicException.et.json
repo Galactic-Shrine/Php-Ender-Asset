@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Vara baaskoht peab olema kohalik absoluutne URL- i asukoht.",
+  "ender.asset.invalid_version": "Vigane varade versioon.",
+  "ender.asset.invalid_path": "Varade rajad peavad olema suhtelised kohalikud teed.",
+  "ender.asset.traversal": "Varatee läbimine on keelatud.",
+  "ender.assets.copy_failed": "Vara ei olnud võimalik kopeerida.",
+  "ender.assets.directory_create_failed": "Varade sihtkohta ei olnud võimalik luua.",
+  "ender.assets.directory_links_forbidden": "Seotud katalooge ei saa kasutada varade avaldamiseks.",
+  "ender.assets.file_links_forbidden": "Seotud faile ei saa kasutada varade avaldamiseks."
+}

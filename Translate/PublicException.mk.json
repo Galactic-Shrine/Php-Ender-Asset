@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Активната база патека мора да биде локална апсолутна URL патека.",
+  "ender.asset.invalid_version": "Инвалидна верзија на активите.",
+  "ender.asset.invalid_path": "Активните патишта мора да бидат релативни локални патишта.",
+  "ender.asset.traversal": "Активниот пат преку патот е забранет.",
+  "ender.assets.copy_failed": "Имот не може да се копира.",
+  "ender.assets.directory_create_failed": "Дестинацијата на активите не може да се создаде.",
+  "ender.assets.directory_links_forbidden": "Везните директории не можат да се користат за објавување на активите.",
+  "ender.assets.file_links_forbidden": "Везните датотеки не можат да се користат за објавување на активите."
+}

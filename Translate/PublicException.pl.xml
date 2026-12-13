@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ścieżka bazowa aktywów musi być lokalną ścieżką bezwzględnego adresu URL.</text>
+  <text key="ender.asset.invalid_version">Nieprawidłowa wersja aktywów.</text>
+  <text key="ender.asset.invalid_path">Ścieżki aktywów muszą być względnymi ścieżkami lokalnymi.</text>
+  <text key="ender.asset.traversal">Trajektoria aktywów jest zabroniona.</text>
+  <text key="ender.assets.copy_failed">Nie można było skopiować składnika aktywów.</text>
+  <text key="ender.assets.directory_create_failed">Nie można było utworzyć miejsca przeznaczenia aktywów.</text>
+  <text key="ender.assets.directory_links_forbidden">Połączone katalogi nie mogą być wykorzystywane do publikowania aktywów.</text>
+  <text key="ender.assets.file_links_forbidden">Powiązane pliki nie mogą być wykorzystywane do publikowania aktywów.</text>
+</translations>

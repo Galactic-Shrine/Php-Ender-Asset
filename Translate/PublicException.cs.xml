@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Trasa základny aktiv musí být místní absolutní URL cesta.</text>
+  <text key="ender.asset.invalid_version">Neplatná verze aktiva.</text>
+  <text key="ender.asset.invalid_path">Cesty aktiv musí být relativní místní cesty.</text>
+  <text key="ender.asset.traversal">Přechod na cestu aktiv je zakázán.</text>
+  <text key="ender.assets.copy_failed">Aktivum nebylo možné zkopírovat.</text>
+  <text key="ender.assets.directory_create_failed">Místo určení aktiva nebylo možné vytvořit.</text>
+  <text key="ender.assets.directory_links_forbidden">Spojené adresáře nelze použít k publikování aktiv.</text>
+  <text key="ender.assets.file_links_forbidden">Spojené soubory nelze použít k publikování aktiv.</text>
+</translations>

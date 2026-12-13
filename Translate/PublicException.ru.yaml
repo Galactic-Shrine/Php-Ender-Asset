@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Путь базы активов должен быть локальным абсолютным URL-путем."
+ender.asset.invalid_version: "Недействительная версия."
+ender.asset.invalid_path: "Пути активов должны быть относительно локальными."
+ender.asset.traversal: "Прохождение пути актива запрещено."
+ender.assets.copy_failed: "Актив не может быть скопирован."
+ender.assets.directory_create_failed: "Место назначения актива создать не удалось."
+ender.assets.directory_links_forbidden: "Связанные каталоги не могут использоваться для публикации активов."
+ender.assets.file_links_forbidden: "Связанные файлы не могут быть использованы для публикации активов."

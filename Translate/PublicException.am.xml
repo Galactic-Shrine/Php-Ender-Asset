@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">የሽያጭ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ.</text>
+  <text key="ender.asset.invalid_version">የንግድ ስሪት የንግድ ስሪት</text>
+  <text key="ender.asset.invalid_path">የሽያጭ መሣሪያዎች የቤት መሣሪያዎች የቤት መሣሪያዎች ይሆናል.</text>
+  <text key="ender.asset.traversal">የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ</text>
+  <text key="ender.assets.copy_failed">የሽያጭ ማግኘት አይችልም.</text>
+  <text key="ender.assets.directory_create_failed">የሽያጭ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ</text>
+  <text key="ender.assets.directory_links_forbidden">የተመሠረተ መኖሪያዎች የፈጠራ መኖሪያዎች ለመውሰድ ሊሆን ይችላል.</text>
+  <text key="ender.assets.file_links_forbidden">የተመሠረተ ፋብሪካዎች መተግበሪያዎች ለማግኘት መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች.</text>
+</translations>

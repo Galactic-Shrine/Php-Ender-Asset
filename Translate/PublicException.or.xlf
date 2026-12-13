@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="or" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Straight of Asset base is a local absolute URL path  ଆପଣଙ୍କ ନଖ ହଳଦିଆ ଦେଖାଯାଉଛି କି ?</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>INVALID ACTIVE  ରବିବାର କେବେ ଦେଖିଛନ୍ତି ।</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Straits of assets must be relative local roads.  ଆପଣଙ୍କ ନଖ ହଳଦିଆ ଦେଖାଯାଉଛି କି ?</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Straight to the Point କାମ ଦେଉନି ସଚେତନତା</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>ଏହା କ’ଣ ପଢନ୍ତୁ ନାହିଁ ।</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟର ଆଶ୍ଚର୍ଯ୍ୟ.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>ପଢନ୍ତୁ: Related directories cannot be used to publish assets.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>ପଢନ୍ତୁ: Links to files cannot be used to publish assets.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Aktibo-oinarriaren bide-izenak URL absolutu lokal bat izan behar du.</text>
+  <text key="ender.asset.invalid_version">Aktiboaren bertsio baliogabea.</text>
+  <text key="ender.asset.invalid_path">Aktiboen bideek tokiko bide erlatiboak izan behar dute.</text>
+  <text key="ender.asset.traversal">Bidegurutze aktiboa debekatuta dago.</text>
+  <text key="ender.assets.copy_failed">Aktiboa ezin izan da kopiatu.</text>
+  <text key="ender.assets.directory_create_failed">Ezin izan da aktiboen helburua sortu.</text>
+  <text key="ender.assets.directory_links_forbidden">Estekatutako direktorioak ezin dira erabili aktiboak argitaratzeko.</text>
+  <text key="ender.assets.file_links_forbidden">Estekatutako fitxategiak ezin dira erabili aktiboak argitaratzeko.</text>
+</translations>

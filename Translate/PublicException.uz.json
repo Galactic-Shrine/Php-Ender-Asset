@@ -1,0 +1,9 @@
+{
+  "ender.asset.invalid_base": "Birlik baz yollar bir lokal mutlak URL yollar olmalıdır.",
+  "ender.asset.invalid_path": "Masiqlik yollar relativ lokal yollar olmalıdır.",
+  "ender.asset.traversal": "U'qotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni pasqotni.",
+  "ender.assets.copy_failed": "Bu aktivni kopyadi olamaz.",
+  "ender.assets.directory_create_failed": "Birlik bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.assets.directory_links_forbidden": "Bağlanan kataloglar bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.assets.file_links_forbidden": "Bağlanan fillar aktivlar yayınlamaz."
+}

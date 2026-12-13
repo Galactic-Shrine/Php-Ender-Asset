@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Активдердин базалык жолу жергиликтүү абсолюттук URL жолу болушу керек."
+ender.asset.invalid_version: "Инвалиддик активдин версиясы."
+ender.asset.invalid_path: "Активдердин жолдору салыштырмалуу жергиликтүү жолдор болушу керек."
+ender.asset.traversal: "Активдердин жолун кесип өтүүгө тыюу салынат."
+ender.assets.copy_failed: "Активди көчүрүүгө мүмкүн эмес болчу."
+ender.assets.directory_create_failed: "Активдин багытын түзүү мүмкүн эмес болчу."
+ender.assets.directory_links_forbidden: "Байланыштуу каталогдорду активдерди жарыялоо үчүн колдонсо болбойт."
+ender.assets.file_links_forbidden: "Байланыштуу файлдар активдерди жарыялоо үчүн колдонулбайт."

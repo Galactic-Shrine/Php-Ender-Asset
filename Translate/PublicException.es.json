@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "El camino base de activos debe ser una ruta URL absoluta local.",
+  "ender.asset.invalid_version": "Versión de activos inválidos.",
+  "ender.asset.invalid_path": "Los caminos de los activos deben ser caminos locales relativos.",
+  "ender.asset.traversal": "Se prohíbe el traversal de la ruta del activo.",
+  "ender.assets.copy_failed": "El activo no podía ser copiado.",
+  "ender.assets.directory_create_failed": "No se puede crear el destino de activos.",
+  "ender.assets.directory_links_forbidden": "Los directorios vinculados no pueden utilizarse para publicar activos.",
+  "ender.assets.file_links_forbidden": "Los archivos enlazados no pueden utilizarse para publicar activos."
+}

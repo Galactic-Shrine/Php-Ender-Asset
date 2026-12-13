@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Ang mga aset base lalong mao ang lokasyonal absolute URL lalong.",
+  "ender.asset.invalid_version": "Ang usa ka version sa Invalid Asset.",
+  "ender.asset.invalid_path": "Ang mga patay sa mga aset mao ang relasyon lokal patay.",
+  "ender.asset.traversal": "Ang lalong transit sa mga aksidente mao ang prohibited.",
+  "ender.assets.copy_failed": "Ang aksidente sa pag-upay sa pag-upay sa pag-upay.",
+  "ender.assets.directory_create_failed": "Ang destinasyon sa asset mao ang wala.",
+  "ender.assets.directory_links_forbidden": "Ang mga direktoriya sa mga link sa pag-uwi sa mga aset.",
+  "ender.assets.file_links_forbidden": "Ang mga file sa link sa pag-edit sa mga aset sa pag-edit sa mga aset sa pag-edit."
+}

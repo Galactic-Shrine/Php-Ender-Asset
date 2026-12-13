@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">พาธไปยังพื้นฐานที่ตั้งไว้ จะต้องเป็นพาธไปยังที่อยู่ URL สัมบูรณ์ภายในเครื่อง</text>
+  <text key="ender.asset.invalid_version">รุ่นสินทรัพย์ไม่ถูกต้อง</text>
+  <text key="ender.asset.invalid_path">พาธแบบ Asse ต้องเป็นพาธที่สัมพันธ์กัน</text>
+  <text key="ender.asset.traversal">ห้ามใช้เส้นทางลับ</text>
+  <text key="ender.assets.copy_failed">ไม่สามารถคัดลอกสินทรัพย์ได้</text>
+  <text key="ender.assets.directory_create_failed">ไม่สามารถสร้างปลายทางของสินทรัพย์ได้</text>
+  <text key="ender.assets.directory_links_forbidden">ไม่สามารถใช้ไดเรกทอรีเชื่อมโยงเพื่อเผยแพร่สินทรัพย์ได้</text>
+  <text key="ender.assets.file_links_forbidden">แฟ้มที่อยู่เชื่อมโยงไม่สามารถใช้ในการลงแจ้งทรัพย์สินได้</text>
+</translations>

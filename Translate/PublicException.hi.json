@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "परिसंपत्ति आधार पथ एक स्थानीय निरपेक्ष यूआरएल पथ होना चाहिए।",
+  "ender.asset.invalid_version": "अवैध परिसंपत्ति संस्करण।",
+  "ender.asset.invalid_path": "परिसंपत्ति पथ के सापेक्ष स्थानीय पथ होना चाहिए।",
+  "ender.asset.traversal": "परिसंपत्ति पथ traversal मना किया जाता है।",
+  "ender.assets.copy_failed": "संपत्ति की नकल नहीं की जा सकती है।",
+  "ender.assets.directory_create_failed": "परिसंपत्ति गंतव्य नहीं बनाया जा सकता है।",
+  "ender.assets.directory_links_forbidden": "संबद्ध निर्देशिकाओं का उपयोग परिसंपत्तियों को प्रकाशित करने के लिए नहीं किया जा सकता है।",
+  "ender.assets.file_links_forbidden": "लिंक्ड फ़ाइलों का उपयोग परिसंपत्तियों को प्रकाशित करने के लिए नहीं किया जा सकता है।"
+}

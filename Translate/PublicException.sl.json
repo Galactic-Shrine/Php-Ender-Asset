@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Osnovna pot sredstev mora biti lokalna absolutna pot URL.",
+  "ender.asset.invalid_version": "Neveljavna različica sredstev.",
+  "ender.asset.invalid_path": "Koristi morajo biti relativne lokalne poti.",
+  "ender.asset.traversal": "Traverzalna pot je prepovedana.",
+  "ender.assets.copy_failed": "Premoženja ni bilo mogoče kopirati.",
+  "ender.assets.directory_create_failed": "Cilja sredstev ni bilo mogoče ustvariti.",
+  "ender.assets.directory_links_forbidden": "Povezanih imenikov ni mogoče uporabiti za objavo sredstev.",
+  "ender.assets.file_links_forbidden": "Povezane datoteke se ne morejo uporabljati za objavo sredstev."
+}

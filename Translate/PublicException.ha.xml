@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset Basic Route ne da wani lokalin abokan URL.</text>
+  <text key="ender.asset.invalid_path">Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar</text>
+  <text key="ender.asset.traversal">Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar Ƙungiyar</text>
+  <text key="ender.assets.copy_failed">The asset zai iya sauke.</text>
+  <text key="ender.assets.directory_create_failed">The asset destination zai iya sa&#x27;a.</text>
+  <text key="ender.assets.directory_links_forbidden">Sauke kafi ne ka iya amfani da kayayyakin.</text>
+  <text key="ender.assets.file_links_forbidden">Sauke filen za ka iya amfani da amfani da kayayyakin.</text>
+</translations>

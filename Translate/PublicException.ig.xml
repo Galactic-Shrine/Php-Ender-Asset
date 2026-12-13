@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">The asset base route must be a local absolute URL route.</text>
+  <text key="ender.asset.invalid_version">Invalid akụkụ version.</text>
+  <text key="ender.asset.invalid_path">The asset paths must be relative local paths.</text>
+  <text key="ender.asset.traversal">Ọzọkwa na-akwụ na-akwụ na-akwụ na-akwụ na-akwụ.</text>
+  <text key="ender.assets.copy_failed">The asset nwere ike ma ọ bụrụ na ị na-ekwu.</text>
+  <text key="ender.assets.directory_create_failed">Ọ dịghị ike na-akụ na-akụ na-akụ.</text>
+  <text key="ender.assets.directory_links_forbidden">N&#x27;ihi na ndị na-ekwu na-ekwu na ndị na-ekwu na-ekwu na-ekwu na-ekwu.</text>
+  <text key="ender.assets.file_links_forbidden">Ọ bụrụ na ị na-ekwu na-ekwu, ị nwere ike ịbụ ihe na-enye ihe na-ekwu.</text>
+</translations>

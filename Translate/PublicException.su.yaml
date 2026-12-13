@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Rute pangkalan aset kudu jadi rute URL mutus lokal."
+ender.asset.invalid_version: "Versi anu sah."
+ender.asset.invalid_path: "Lalakna laluan aset kudu relatif laluan lokal."
+ender.asset.traversal: "Property laluan laluan dilarang."
+ender.assets.copy_failed: "Aset ieu teu bisa disalin."
+ender.assets.directory_create_failed: "Destinasi aset nu bisa dicipta."
+ender.assets.directory_links_forbidden: "direktori nu bisa dipaké pikeun publikasi aset."
+ender.assets.file_links_forbidden: "Fail nu bisa dipaké pikeun publikasi aset."

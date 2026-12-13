@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Trasa základny aktiv musí být místní absolutní URL cesta."
+ender.asset.invalid_version: "Neplatná verze aktiva."
+ender.asset.invalid_path: "Cesty aktiv musí být relativní místní cesty."
+ender.asset.traversal: "Přechod na cestu aktiv je zakázán."
+ender.assets.copy_failed: "Aktivum nebylo možné zkopírovat."
+ender.assets.directory_create_failed: "Místo určení aktiva nebylo možné vytvořit."
+ender.assets.directory_links_forbidden: "Spojené adresáře nelze použít k publikování aktiv."
+ender.assets.file_links_forbidden: "Spojené soubory nelze použít k publikování aktiv."

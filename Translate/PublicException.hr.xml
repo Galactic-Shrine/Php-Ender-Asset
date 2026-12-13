@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Put baze imovine mora biti lokalni apsolutni URL put.</text>
+  <text key="ender.asset.invalid_version">Invalidna verzija imovine.</text>
+  <text key="ender.asset.invalid_path">Putovi imovine moraju biti relativni lokalni putovi.</text>
+  <text key="ender.asset.traversal">Proizvodni put je zabranjen.</text>
+  <text key="ender.assets.copy_failed">Proizvodi se ne mogu kopirati.</text>
+  <text key="ender.assets.directory_create_failed">Cilj imovine nije mogao biti stvoren.</text>
+  <text key="ender.assets.directory_links_forbidden">Povezani direktori ne mogu se koristiti za objavljivanje imovine.</text>
+  <text key="ender.assets.file_links_forbidden">Povezani datoteke ne mogu se koristiti za objavljivanje imovine.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ അഥവാ.</text>
+  <text key="ender.asset.invalid_version">ഇൻഫൈഡ് ഫേസ്ബുക്ക് വാർത്ത</text>
+  <text key="ender.asset.invalid_path">പൈവ പാർട്ടികൾ സ്വകാര്യ പാർട്ടികൾ ആയിരിക്കണം.</text>
+  <text key="ender.asset.traversal">പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ പാർട്ടികൾ</text>
+  <text key="ender.assets.copy_failed">പണം കോപ്പിക്കാനാവില്ല.</text>
+  <text key="ender.assets.directory_create_failed">അഭ്യർത്ഥം സൃഷ്ടിക്കാനാവില്ല.</text>
+  <text key="ender.assets.directory_links_forbidden">ബന്ധപ്പെട്ട ഡാറ്ററുകൾ പൈസ വിതരണത്തിന് ഉപയോഗിക്കാനാവില്ല.</text>
+  <text key="ender.assets.file_links_forbidden">ബന്ധപ്പെട്ട ഫയലുകൾ ഫയലുകൾ publish ചെയ്യാൻ ഉപയോഗിക്കാനാവില്ല.</text>
+</translations>

@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Ny lalàn'ny fonosana dia tokony ho lalàn'ny tranonkala URL tsy manam-paharoa.",
+  "ender.asset.invalid_version": "Ny endriky ny tombontsoa tsy misy fahazoan-dalana.",
+  "ender.asset.invalid_path": "Ny lalana ara-dalàna dia tokony ho lalana ara-dalàna mifanaraka.",
+  "ender.asset.traversal": "Tsy voatery ny fidirana amin'ny alalan'ny lalana.",
+  "ender.assets.copy_failed": "Tsy azo atao ny mametra ny varotra.",
+  "ender.assets.directory_create_failed": "Tsy azo atao ny mamorona ny tanjona.",
+  "ender.assets.directory_links_forbidden": "Tsy azo ampiasaina amin'ny famolavolana ny fitaovana.",
+  "ender.assets.file_links_forbidden": "Ny rakitra mifandray dia tsy azo ampiasaina amin'ny famantarana ny fananana."
+}

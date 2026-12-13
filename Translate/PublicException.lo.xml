@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ / ຫນ້າທໍາອິດ</text>
+  <text key="ender.asset.invalid_version">ສະພາບອາກາດ Invalid Version</text>
+  <text key="ender.asset.invalid_path">ສະຫນັບສະຫນູນທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາ.</text>
+  <text key="ender.asset.traversal">ການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມບໍ່ຈໍາກັດ</text>
+  <text key="ender.assets.copy_failed">ສະຫນັບສະຫນູນທີ່ບໍ່ສາມາດໄດ້ຮັບການ copied.</text>
+  <text key="ender.assets.directory_create_failed">ສະຫນັບສະຫນູນທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາທີ່ໃຊ້ເວລາ.</text>
+  <text key="ender.assets.directory_links_forbidden">ການນໍາໃຊ້ໂທລະສັບມືຖືທີ່ກ່ຽວຂ້ອງບໍ່ສາມາດຖືກນໍາໃຊ້ສໍາລັບການອຸປະກອນການອຸປະກອນ.</text>
+  <text key="ender.assets.file_links_forbidden">ສະບັບທີ່ກ່ຽວຂ້ອງບໍ່ສາມາດຖືກນໍາໃຊ້ສໍາລັບການອະນຸຍາດຂອງອຸປະກອນ.</text>
+</translations>

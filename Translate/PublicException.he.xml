@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">נתיב בסיס נכסים חייב להיות דרך כתובת URL מקורית מקומית.</text>
+  <text key="ender.asset.invalid_version">גרסה של נכסים לא חוקיים</text>
+  <text key="ender.asset.invalid_path">נתיבי נכסים חייבים להיות מסלולים מקומיים יחסית.</text>
+  <text key="ender.asset.traversal">מסלול נכסים אסור.</text>
+  <text key="ender.assets.copy_failed">לא ניתן להעתיק את הנכס.</text>
+  <text key="ender.assets.directory_create_failed">לא ניתן ליצור את יעד הנכס.</text>
+  <text key="ender.assets.directory_links_forbidden">לא ניתן להשתמש בספריות מקושרות כדי לפרסם נכסים.</text>
+  <text key="ender.assets.file_links_forbidden">קבצים מקושרים לא ניתן להשתמש כדי לפרסם נכסים.</text>
+</translations>

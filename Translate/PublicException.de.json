@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Der Asset-Basispfad muss ein lokaler absoluter URL-Pfad sein.",
+  "ender.asset.invalid_version": "Version ungültiger Assets.",
+  "ender.asset.invalid_path": "Asset Paths müssen relative lokale Pfade sein.",
+  "ender.asset.traversal": "Asset Path Traversal ist verboten.",
+  "ender.assets.copy_failed": "Das Asset konnte nicht kopiert werden.",
+  "ender.assets.directory_create_failed": "Der Asset-Zielort konnte nicht erstellt werden.",
+  "ender.assets.directory_links_forbidden": "Verlinkte Verzeichnisse können nicht zur Veröffentlichung von Assets verwendet werden.",
+  "ender.assets.file_links_forbidden": "Verknüpfte Dateien können nicht zum Veröffentlichen von Assets verwendet werden."
+}

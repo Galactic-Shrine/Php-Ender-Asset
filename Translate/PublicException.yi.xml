@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">ערקט בסיס פּערער איז אַ מקומי אַ אקלייקט URL פּער.</text>
+  <text key="ender.asset.invalid_version">ער האט ער ער האט ער ער ער ער.</text>
+  <text key="ender.asset.invalid_path">ערקט דרכים חייבים להיות יחסי מקומי דרכים.</text>
+  <text key="ender.asset.traversal">ער האט ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער ער</text>
+  <text key="ender.assets.copy_failed">אין די רכוש יכול להיות עותק.</text>
+  <text key="ender.assets.directory_create_failed">אין די מטבע האט געגרינד.</text>
+  <text key="ender.assets.directory_links_forbidden">די רייַבן רייַבן אינך נוצן לייַבן רייַבן רייַבן.</text>
+  <text key="ender.assets.file_links_forbidden">אין די קבצים זענען אפעלן צו פרסום נכסים.</text>
+</translations>

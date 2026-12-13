@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Omaisuuden peruspolun on oltava paikallinen absoluuttinen URL-polku.</text>
+  <text key="ender.asset.invalid_version">Virheellinen omaisuuserän versio.</text>
+  <text key="ender.asset.invalid_path">Omaisuusreittien on oltava suhteellisia paikallisia polkuja.</text>
+  <text key="ender.asset.traversal">Omaisuusreitin kulku on kielletty.</text>
+  <text key="ender.assets.copy_failed">Hyödykettä ei voitu kopioida.</text>
+  <text key="ender.assets.directory_create_failed">Omaisuuskohdetta ei voitu luoda.</text>
+  <text key="ender.assets.directory_links_forbidden">Linkitettyjä hakemistoja ei voida käyttää varojen julkaisemiseen.</text>
+  <text key="ender.assets.file_links_forbidden">Linkittyjä tiedostoja ei voida käyttää varojen julkaisemiseen.</text>
+</translations>

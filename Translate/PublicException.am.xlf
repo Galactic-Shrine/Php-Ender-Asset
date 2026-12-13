@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="am" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>የሽያጭ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ ገጽ.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>የንግድ ስሪት የንግድ ስሪት</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>የሽያጭ መሣሪያዎች የቤት መሣሪያዎች የቤት መሣሪያዎች ይሆናል.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ የሽያጭ</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>የሽያጭ ማግኘት አይችልም.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>የሽያጭ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>የተመሠረተ መኖሪያዎች የፈጠራ መኖሪያዎች ለመውሰድ ሊሆን ይችላል.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>የተመሠረተ ፋብሪካዎች መተግበሪያዎች ለማግኘት መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች መተግበሪያዎች.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "D'Aset Base Path is a local absolute URL Path."
+ender.asset.invalid_version: "Versiune a'r a'r a'r a'r a'r a'r a'r"
+ender.asset.invalid_path: "D'Arte e's relativ local paths."
+ender.asset.traversal: "D'acet route traversal e is prohibited."
+ender.assets.copy_failed: "Sa' e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e"
+ender.assets.directory_create_failed: "Destination asset e non se cree."
+ender.assets.directory_links_forbidden: "D'Arte a' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e'"
+ender.assets.file_links_forbidden: "Failets e-mails e-mails e-mails e-mails e-mails e-mails e-mails e-mails e-mails e-mails e-mails e-mails."

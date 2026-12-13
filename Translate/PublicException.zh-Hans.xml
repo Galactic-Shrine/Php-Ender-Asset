@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">资产基础路径必须是本地绝对的 URL 路径。</text>
+  <text key="ender.asset.invalid_version">无效的资产版本。</text>
+  <text key="ender.asset.invalid_path">资产路径必须是相对的本地路径.</text>
+  <text key="ender.asset.traversal">禁止资产过道。</text>
+  <text key="ender.assets.copy_failed">无法复制该资产。</text>
+  <text key="ender.assets.directory_create_failed">无法创建资产目的地。</text>
+  <text key="ender.assets.directory_links_forbidden">链接目录不能用于发布资产。</text>
+  <text key="ender.assets.file_links_forbidden">链接的文件不能用于发布资产。</text>
+</translations>

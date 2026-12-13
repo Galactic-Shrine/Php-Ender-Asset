@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "O caminho de base do ativo deve ser um caminho URL local absoluto."
+ender.asset.invalid_version: "Versão de ativos inválidos."
+ender.asset.invalid_path: "Caminhos de ativos devem ser caminhos locais relativos."
+ender.asset.traversal: "Atravessamento de bens é proibido."
+ender.assets.copy_failed: "O ativo não pôde ser copiado."
+ender.assets.directory_create_failed: "O destino dos ativos não pôde ser criado."
+ender.assets.directory_links_forbidden: "Diretórios conectados não podem ser usados para publicar bens."
+ender.assets.file_links_forbidden: "Arquivos conectados não podem ser usados para publicar bens."

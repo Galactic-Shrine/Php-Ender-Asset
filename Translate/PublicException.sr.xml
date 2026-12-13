@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Активна база пута мора бити локални апсолутни URL пута.</text>
+  <text key="ender.asset.invalid_version">Инвалидна верзија имовине.</text>
+  <text key="ender.asset.invalid_path">Активни путеви морају бити релативни локални путеви.</text>
+  <text key="ender.asset.traversal">Забрањено је путовање преко имовине.</text>
+  <text key="ender.assets.copy_failed">Актив се не може копирати.</text>
+  <text key="ender.assets.directory_create_failed">Циљ имовине није могао да се створи.</text>
+  <text key="ender.assets.directory_links_forbidden">Везани директоријуми се не могу користити за објављивање имовине.</text>
+  <text key="ender.assets.file_links_forbidden">Везане датотеке се не могу користити за објављивање имовине.</text>
+</translations>

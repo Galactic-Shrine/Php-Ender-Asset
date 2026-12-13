@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ur" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Aset Base راستے کو ایک مقامی مکمل طور پر ایک راستہ ہونا ضروری ہے.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>غیر متصل سرمایہ کاری ورژن میں.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>اس طرح کے راستے نسبتاً مقامی راستے ہونا ضروری ہے۔</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>اسسیٹ راہداری کو حرام قرار دیا گیا ہے۔</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>سرمایہ کاری کو نقل نہیں کیا جا سکتا تھا۔</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>سرمایہ کاری کی منزل پیدا نہیں ہو سکی۔</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>لنکڈ ڈائریکٹرز کو سرمایہ کاری کی اشاعت کے لیے استعمال نہیں کیا جا سکتا۔</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>مالیہ کی اشاعت کے لیے لنکڈ فائلیں استعمال نہیں کی جا سکتی۔</target></trans-unit>
+    </body>
+  </file>
+</xliff>

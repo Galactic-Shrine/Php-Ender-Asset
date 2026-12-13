@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Asset base sti skal være en lokal absolut URL-sti."
+ender.asset.invalid_version: "Ugyldig aktivversion."
+ender.asset.invalid_path: "Asset stier skal være relative lokale stier."
+ender.asset.traversal: "Asset sti traversal er forbudt."
+ender.assets.copy_failed: "Aktivet kunne ikke kopieres."
+ender.assets.directory_create_failed: "Aktivet destination kunne ikke oprettes."
+ender.assets.directory_links_forbidden: "Linkede mapper kan ikke bruges til at offentliggøre aktiver."
+ender.assets.file_links_forbidden: "Sammenkædede filer kan ikke bruges til at offentliggøre aktiver."

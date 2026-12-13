@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "مسیر پایه دارایی باید یک مسیر URL مطلق محلی باشد."
+ender.asset.invalid_version: "نسخه دارایی Invalid"
+ender.asset.invalid_path: "مسیر دارایی باید مسیرهای محلی نسبی باشد."
+ender.asset.traversal: "راه فرار از دارایی ممنوع است."
+ender.assets.copy_failed: "این دارایی را نمی توان کپی کرد."
+ender.assets.directory_create_failed: "مقصد دارایی نمی تواند ایجاد شود."
+ender.assets.directory_links_forbidden: "دایرکتوری های لینک شده را نمی توان برای انتشار دارایی ها استفاده کرد."
+ender.assets.file_links_forbidden: "فایل های مرتبط را نمی توان برای انتشار دارایی ها استفاده کرد."

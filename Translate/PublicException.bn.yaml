@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "পাথের সুনির্দিষ্ট পাথ হওয়া আবশ্যক।"
+ender.asset.invalid_version: "অ্যাকাউন্ট সংস্করণ"
+ender.asset.invalid_path: "পাথ অনুযায়ী স্থানীয় পাথ হতে হবে।"
+ender.asset.traversal: "প্রচলিত রাস্তা পারসোনাল নিষিদ্ধ।"
+ender.assets.copy_failed: "বস্তু কপি করা যায়নি।"
+ender.assets.directory_create_failed: "গন্তব্যস্থল রূপে চিহ্নিত করা যায়নি।"
+ender.assets.directory_links_forbidden: "ডিরেক্টরি প্রকাশ করার জন্য ব্যবহার করা যাবে না।"
+ender.assets.file_links_forbidden: "প্রতীকচিহ্ন প্রকাশ করার জন্য লিঙ্ক দ্বারা ব্যবহৃত ফাইল উপস্থিত করা সম্ভব নয়।"

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">O camiño de base debe ser un enderezo URL absoluto local.</text>
+  <text key="ender.asset.invalid_version">Versión de activos non válidos.</text>
+  <text key="ender.asset.invalid_path">Os camiños deben ser de carácter local.</text>
+  <text key="ender.asset.traversal">Queda prohibido o transporte por estrada.</text>
+  <text key="ender.assets.copy_failed">Non se pode copiar o activo.</text>
+  <text key="ender.assets.directory_create_failed">Non se puido crear o destino de activos.</text>
+  <text key="ender.assets.directory_links_forbidden">Os directorios enlazados non se poden usar para publicar activos.</text>
+  <text key="ender.assets.file_links_forbidden">Os ficheiros enlazados non se poden utilizar para publicar activos.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Путь базы активов должен быть локальным абсолютным URL-путем.</text>
+  <text key="ender.asset.invalid_version">Недействительная версия.</text>
+  <text key="ender.asset.invalid_path">Пути активов должны быть относительно локальными.</text>
+  <text key="ender.asset.traversal">Прохождение пути актива запрещено.</text>
+  <text key="ender.assets.copy_failed">Актив не может быть скопирован.</text>
+  <text key="ender.assets.directory_create_failed">Место назначения актива создать не удалось.</text>
+  <text key="ender.assets.directory_links_forbidden">Связанные каталоги не могут использоваться для публикации активов.</text>
+  <text key="ender.assets.file_links_forbidden">Связанные файлы не могут быть использованы для публикации активов.</text>
+</translations>

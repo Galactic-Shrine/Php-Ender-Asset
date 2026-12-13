@@ -9,10 +9,15 @@
  */
 namespace GalacticShrine\Ender\Asset;
 
-final class AssetException extends \InvalidArgumentException {
+final class AssetException extends \InvalidArgumentException implements \GalacticShrine\Translation\Contracts\TranslatableExceptionInterface {
 
     public function __construct(public readonly string $MessageKey, string $Fallback) {
         
         parent::__construct($Fallback);
+    }
+
+    public function GetTranslatableMessage(): \GalacticShrine\Translation\Contracts\TranslatableMessage
+    {
+        return new \GalacticShrine\Translation\Contracts\TranslatableMessage($this->MessageKey, [], $this->getMessage(), 'exceptions');
     }
 }

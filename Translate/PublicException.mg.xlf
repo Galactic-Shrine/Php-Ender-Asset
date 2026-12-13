@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Ny lalàn&#x27;ny fonosana dia tokony ho lalàn&#x27;ny tranonkala URL tsy manam-paharoa.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Ny endriky ny tombontsoa tsy misy fahazoan-dalana.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Ny lalana ara-dalàna dia tokony ho lalana ara-dalàna mifanaraka.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Tsy voatery ny fidirana amin&#x27;ny alalan&#x27;ny lalana.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Tsy azo atao ny mametra ny varotra.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>Tsy azo atao ny mamorona ny tanjona.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Tsy azo ampiasaina amin&#x27;ny famolavolana ny fitaovana.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Ny rakitra mifandray dia tsy azo ampiasaina amin&#x27;ny famantarana ny fananana.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

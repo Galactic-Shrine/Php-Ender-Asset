@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Pwodwi baz aktiv yo dwe yon Pwodwi URL absolute lokal."
+ender.asset.invalid_version: "Vèsyon nan aksè invalid."
+ender.asset.invalid_path: "Routes aksè yo dwe relasyon lokal routes."
+ender.asset.traversal: "Pwodwi atravè nan aksè yo se prohibite."
+ender.assets.copy_failed: "Li se pa ka fè kopye."
+ender.assets.directory_create_failed: "Li se pa kapab kreye destinasyon aktiv."
+ender.assets.directory_links_forbidden: "Li nan direktori yo pa ka itilize pou publish aktiv yo."
+ender.assets.file_links_forbidden: "Li nan dosye yo pa ka itilize pou yo publish aktivite."

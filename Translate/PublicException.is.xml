@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Verkefni-baseðferð verður að vera staðbundinn absolutt URL leið.</text>
+  <text key="ender.asset.invalid_version">Invalid eign verslun.</text>
+  <text key="ender.asset.invalid_path">Verkefni leiðir þurfa að vera samræmi staðbundna leiðir.</text>
+  <text key="ender.asset.traversal">Verkefni ferða ferðar er bannað.</text>
+  <text key="ender.assets.copy_failed">Verkefnið gæti ekki verið kopið.</text>
+  <text key="ender.assets.directory_create_failed">Verkefnið var ekki hægt að skapa.</text>
+  <text key="ender.assets.directory_links_forbidden">Leyfir skrifstofur geta ekki verið notaðar til að útgáfa eignir.</text>
+  <text key="ender.assets.file_links_forbidden">Linkuð skrá er ekki hægt að nota til að útgáfa eignir.</text>
+</translations>

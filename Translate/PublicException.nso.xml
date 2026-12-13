@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Moka ya basisa ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.asset.invalid_version">Moka ya Moka.</text>
+  <text key="ender.asset.invalid_path">Moka ya Moka ya Moka ya Moka ya Moka.</text>
+  <text key="ender.asset.traversal">Moka go go go go go go go go go go go go go go go.</text>
+  <text key="ender.assets.copy_failed">Moka le Moka le Moka.</text>
+  <text key="ender.assets.directory_create_failed">Moka ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.assets.directory_links_forbidden">Moka le moka le moka le moka le moka le moka.</text>
+  <text key="ender.assets.file_links_forbidden">Moka le moka le moka le moka le moka</text>
+</translations>

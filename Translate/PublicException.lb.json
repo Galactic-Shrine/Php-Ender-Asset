@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Asset Base Path muss eng lokalen absolut URL Path sinn.",
+  "ender.asset.invalid_version": "Versioun vum Invalid Asset.",
+  "ender.asset.invalid_path": "Asset Paths muss relativ lokalen Paths sinn.",
+  "ender.asset.traversal": "Asset Path traversal ass verbannt.",
+  "ender.assets.copy_failed": "De Vermögenswert kann net kopéiert ginn.",
+  "ender.assets.directory_create_failed": "D'Destinatioun vum Vermögenswert kann net gemaach ginn.",
+  "ender.assets.directory_links_forbidden": "Linked Directory kann fir d'Vermögenswert publizéiert ginn.",
+  "ender.assets.file_links_forbidden": "Linked Files kann net benotzt ginn fir d'Veröffentlichung vun Vermögenswerten."
+}

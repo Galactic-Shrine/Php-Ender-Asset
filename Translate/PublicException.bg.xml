@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Базовият маршрут на активите трябва да бъде местен абсолютен URL път.</text>
+  <text key="ender.asset.invalid_version">Невалидна версия на актив.</text>
+  <text key="ender.asset.invalid_path">Пътищата на активите трябва да са относителни местни пътища.</text>
+  <text key="ender.asset.traversal">Пътят на активите е забранен.</text>
+  <text key="ender.assets.copy_failed">Агентът не може да бъде копиран.</text>
+  <text key="ender.assets.directory_create_failed">Целта на актива не може да бъде създадена.</text>
+  <text key="ender.assets.directory_links_forbidden">Свързаните директории не могат да бъдат използвани за публикуване на активи.</text>
+  <text key="ender.assets.file_links_forbidden">Свързаните файлове не могат да бъдат използвани за публикуване на активи.</text>
+</translations>

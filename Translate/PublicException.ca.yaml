@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "La ruta a l' inici de la base ha de ser una ruta URL absoluta local."
+ender.asset.invalid_version: "Versió de l' actiu no vàlida."
+ender.asset.invalid_path: "Els camins d' inici han de ser camins locals relatius."
+ender.asset.traversal: "Està prohibit el traversal dels camps."
+ender.assets.copy_failed: "No s' ha pogut copiar l' actiu."
+ender.assets.directory_create_failed: "No s' ha pogut crear el destí de l' actiu."
+ender.assets.directory_links_forbidden: "Els directoris enllaçats no es poden usar per publicar actius."
+ender.assets.file_links_forbidden: "No es poden usar fitxers enllaçats per publicar actius."

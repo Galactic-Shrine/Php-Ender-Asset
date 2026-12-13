@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Laluan pangkalan aset kudu minangka laluan URL lokal mutlak."
+ender.asset.invalid_version: "Versi Invalid asset."
+ender.asset.invalid_path: "Laluan aset kudu dadi laluan lokal relatif."
+ender.asset.traversal: "Property laluan traversal iku dilarang."
+ender.assets.copy_failed: "Aset iki ora bisa disalin."
+ender.assets.directory_create_failed: "Destinasi aset ora bisa dicipta."
+ender.assets.directory_links_forbidden: "Direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori lan direktori."
+ender.assets.file_links_forbidden: "Fail-fail sing bisa digunakake kanggo diterbitake aset."

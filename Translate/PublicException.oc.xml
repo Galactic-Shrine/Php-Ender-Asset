@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">La patz de base d&#x27;actius pòt èsser una patz d&#x27;URL absoluta local.</text>
+  <text key="ender.asset.invalid_version">version de l&#x27;accion invalid.</text>
+  <text key="ender.asset.invalid_path">Los camins d&#x27;actius pòdon èsser relativament locals.</text>
+  <text key="ender.asset.traversal">Lo pas d&#x27;accion es prohibit.</text>
+  <text key="ender.assets.copy_failed">Lo patrimòni es pas copiat.</text>
+  <text key="ender.assets.directory_create_failed">La destinacion de l&#x27;accion es pas creada.</text>
+  <text key="ender.assets.directory_links_forbidden">Las directorias vinculadas pòdon pas èsser utilizadas per publicar d&#x27;actius.</text>
+  <text key="ender.assets.file_links_forbidden">Los fichièrs connectats pòdon pas èsser utilizats per publicar los actius.</text>
+</translations>

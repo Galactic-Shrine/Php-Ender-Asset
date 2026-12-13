@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ang mga aset base lalong mao ang lokasyonal absolute URL lalong.</text>
+  <text key="ender.asset.invalid_version">Ang usa ka version sa Invalid Asset.</text>
+  <text key="ender.asset.invalid_path">Ang mga patay sa mga aset mao ang relasyon lokal patay.</text>
+  <text key="ender.asset.traversal">Ang lalong transit sa mga aksidente mao ang prohibited.</text>
+  <text key="ender.assets.copy_failed">Ang aksidente sa pag-upay sa pag-upay sa pag-upay.</text>
+  <text key="ender.assets.directory_create_failed">Ang destinasyon sa asset mao ang wala.</text>
+  <text key="ender.assets.directory_links_forbidden">Ang mga direktoriya sa mga link sa pag-uwi sa mga aset.</text>
+  <text key="ender.assets.file_links_forbidden">Ang mga file sa link sa pag-edit sa mga aset sa pag-edit sa mga aset sa pag-edit.</text>
+</translations>

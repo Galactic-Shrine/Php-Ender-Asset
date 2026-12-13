@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Pozicioni bazë iset duhet të jetë një pozicion URL absolut lokal.",
+  "ender.asset.invalid_version": "Version i pavlefshëm aset.",
+  "ender.asset.invalid_path": "Rrugët e hapura duhet të jenë relative në rrugët lokale.",
+  "ender.asset.traversal": "Rruga e hapjes është e ndaluar.",
+  "ender.assets.copy_failed": "Asetet nuk mund të kopjohen.",
+  "ender.assets.directory_create_failed": "Destinacioni i aseteve nuk mund të krijohet.",
+  "ender.assets.directory_links_forbidden": "Directories nuk mund të përdoren për publikimin e pasurive.",
+  "ender.assets.file_links_forbidden": "File e lidhur nuk mund të përdoren për të botuar vlerat."
+}

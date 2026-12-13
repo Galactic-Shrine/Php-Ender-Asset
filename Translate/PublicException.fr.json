@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Le chemin de base des ressources doit être un chemin d’URL absolu local.",
+  "ender.asset.invalid_version": "La version de la ressource est invalide.",
+  "ender.asset.invalid_path": "Les chemins de ressources doivent être relatifs et locaux.",
+  "ender.asset.traversal": "Un chemin de ressource ne peut pas remonter dans l’arborescence.",
+  "ender.assets.copy_failed": "La ressource n’a pas pu être copiée.",
+  "ender.assets.directory_create_failed": "La destination des ressources n’a pas pu être créée.",
+  "ender.assets.directory_links_forbidden": "Les répertoires liés ne peuvent pas servir à publier les ressources.",
+  "ender.assets.file_links_forbidden": "Les fichiers liés ne peuvent pas servir à publier les ressources."
+}

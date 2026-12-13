@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Активната база патека мора да биде локална апсолутна URL патека.</text>
+  <text key="ender.asset.invalid_version">Инвалидна верзија на активите.</text>
+  <text key="ender.asset.invalid_path">Активните патишта мора да бидат релативни локални патишта.</text>
+  <text key="ender.asset.traversal">Активниот пат преку патот е забранет.</text>
+  <text key="ender.assets.copy_failed">Имот не може да се копира.</text>
+  <text key="ender.assets.directory_create_failed">Дестинацијата на активите не може да се создаде.</text>
+  <text key="ender.assets.directory_links_forbidden">Везните директории не можат да се користат за објавување на активите.</text>
+  <text key="ender.assets.file_links_forbidden">Везните датотеки не можат да се користат за објавување на активите.</text>
+</translations>

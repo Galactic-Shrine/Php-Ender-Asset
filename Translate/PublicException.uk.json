@@ -1,0 +1,10 @@
+{
+  "ender.asset.invalid_base": "Встановити базовий шлях повинен бути локальним абсолютним кроком URL.",
+  "ender.asset.invalid_version": "Неточна версія активів.",
+  "ender.asset.invalid_path": "Шляхи активів повинні бути відносними локальними шляхами.",
+  "ender.asset.traversal": "Заборонено перехідний шлях.",
+  "ender.assets.copy_failed": "Не вдалося скопіювати актив.",
+  "ender.assets.directory_create_failed": "Не вдалося створити пункт призначення активу.",
+  "ender.assets.directory_links_forbidden": "Не можна використовувати для опублікування активів.",
+  "ender.assets.file_links_forbidden": "Не можна використовувати файли, щоб публікувати активи."
+}

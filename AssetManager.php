@@ -16,7 +16,9 @@ namespace GalacticShrine\Ender\Asset;
  */
 final readonly class AssetManager {
 
-    public function __construct(private string $BasePath = '/Assets', private ?string $Version = null) {
+    /** @param array<string,string> $Published */
+    public function __construct(private string $BasePath = '/Assets', private ?string $Version = null,
+        private array $Published = [], private bool $PublicLayout = false) {
 
         if (!preg_match('#\A/(?:[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*)?\z#D', $BasePath)) {
 
@@ -30,7 +32,7 @@ final readonly class AssetManager {
 
     public function Url(string $Path): string {
 
-        if ($Path === '' || strlen($Path) > 1024 || !preg_match('#\A[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*\z#D', $Path)) {
+        if ($Path === '' || strlen($Path) > 1024 || !preg_match('#\A[A-Za-z0-9._@-]+(?:/[A-Za-z0-9._@-]+)*\z#D', $Path)) {
 
             throw new AssetException('ender.asset.invalid_path', 'Asset paths must be relative local paths.');
         }
@@ -43,6 +45,16 @@ final readonly class AssetManager {
             }
         }
 
+        $Published = $this->Published[$Path] ?? null;
+        if ($Published === null && str_starts_with($Path, 'styles/')) {
+            $Published = $this->Published['CSS/' . substr($Path, strlen('styles/'))] ?? null;
+        }
+        if ($Published !== null) {
+            return '/' . AssetFiles::Relative($Published);
+        }
+        if ($this->PublicLayout && AssetConfiguration::Allows($Path)) {
+            return '/' . AssetFiles::Relative($Path);
+        }
         $Url = rtrim($this->BasePath, '/') . '/' . $Path;
         return $this->Version === null ? $Url : $Url . '?v=' . rawurlencode($this->Version);
     }

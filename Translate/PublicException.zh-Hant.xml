@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">資源基路徑必須是地區的 URL 絕對路徑。</text>
+  <text key="ender.asset.invalid_version">不合法的資產版本。</text>
+  <text key="ender.asset.invalid_path">有資源的路由必須是相對地區的路由。</text>
+  <text key="ender.asset.traversal">有資產出行被禁入了</text>
+  <text key="ender.assets.copy_failed">無法复制此資產。</text>
+  <text key="ender.assets.directory_create_failed">無法建立資源目的地。</text>
+  <text key="ender.assets.directory_links_forbidden">不能用已連接的目錄來公布資產。</text>
+  <text key="ender.assets.file_links_forbidden">已連接的檔案無法被用於公出資產。</text>
+</translations>

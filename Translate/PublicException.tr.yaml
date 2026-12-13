@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Zengin temel yol yerel mutlak URL yolu olmalıdır."
+ender.asset.invalid_version: "Invalid varlık versiyonu."
+ender.asset.invalid_path: "Varlık yolları göreceli yerel yollar olmalıdır."
+ender.asset.traversal: "Varlık yolu traversal yasaktır."
+ender.assets.copy_failed: "Varlık kopyalanamazdı."
+ender.assets.directory_create_failed: "Varlık hedefi yaratılmadı."
+ender.assets.directory_links_forbidden: "Bağlantılı yönetmenler varlıkları yayınlamak için kullanılamazlar."
+ender.assets.file_links_forbidden: "Bağlantılı dosyalar varlıkları yayınlamak için kullanılamaz."

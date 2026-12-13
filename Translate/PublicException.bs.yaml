@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Put baze imovine mora biti lokalni apsolutni URL put."
+ender.asset.invalid_version: "Invalidna verzija imovine."
+ender.asset.invalid_path: "Putovi imovine moraju biti relativni lokalni putovi."
+ender.asset.traversal: "Proizvodni put je zabranjen."
+ender.assets.copy_failed: "Proizvod se ne može kopirati."
+ender.assets.directory_create_failed: "Cilj imovine nije mogao biti stvoren."
+ender.assets.directory_links_forbidden: "Povezani katalogi se ne mogu koristiti za objavljivanje imovine."
+ender.assets.file_links_forbidden: "Povezani datoteci se ne mogu koristiti za objavljivanje imovine."

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Path basis asset harus berupa lokasi URL absolut lokal.</text>
+  <text key="ender.asset.invalid_version">Versi aset tidak valid.</text>
+  <text key="ender.asset.invalid_path">Path asset harus relatif lokal path.</text>
+  <text key="ender.asset.traversal">Aset path traversal dilarang.</text>
+  <text key="ender.assets.copy_failed">Aset tidak bisa disalin.</text>
+  <text key="ender.assets.directory_create_failed">Tujuan aset tidak dapat dibuat.</text>
+  <text key="ender.assets.directory_links_forbidden">Direktori terkait tidak dapat digunakan untuk mempublikasikan aset.</text>
+  <text key="ender.assets.file_links_forbidden">Berkas terkait tidak dapat digunakan untuk mempublikasikan aset.</text>
+</translations>

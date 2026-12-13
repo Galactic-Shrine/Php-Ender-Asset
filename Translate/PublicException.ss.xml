@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Umhlahlandlela ibhizinisi ibhizinisi ibhizinisi ibhizinisi ibhizinisi ibhizinisi.</text>
+  <text key="ender.asset.invalid_version">Imikhiqizo Letihlobene</text>
+  <text key="ender.asset.invalid_path">Umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.asset.traversal">Imikhiqizo Letihlobene</text>
+  <text key="ender.assets.copy_failed">Umhlahlandlela ayikophiwa.</text>
+  <text key="ender.assets.directory_create_failed">Kuhlolwe kulungile nge-Active Destination.</text>
+  <text key="ender.assets.directory_links_forbidden">Kuhlolwe kulungile nge-i-i-i-i-i-i-i-i-i-i-i</text>
+  <text key="ender.assets.file_links_forbidden">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+</translations>

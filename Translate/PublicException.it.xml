@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Il percorso base delle risorse deve essere un percorso URL assoluto locale.</text>
+  <text key="ender.asset.invalid_version">Versione patrimoniale non valida.</text>
+  <text key="ender.asset.invalid_path">I percorsi di asset devono essere percorsi locali relativi.</text>
+  <text key="ender.asset.traversal">Il traversale del percorso di bene è proibito.</text>
+  <text key="ender.assets.copy_failed">Il bene non poteva essere copiato.</text>
+  <text key="ender.assets.directory_create_failed">La destinazione degli asset non potrebbe essere creata.</text>
+  <text key="ender.assets.directory_links_forbidden">Le directory collegate non possono essere utilizzate per pubblicare i beni.</text>
+  <text key="ender.assets.file_links_forbidden">I file collegati non possono essere utilizzati per pubblicare i beni.</text>
+</translations>

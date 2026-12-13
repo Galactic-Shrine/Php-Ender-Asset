@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset base path ஒரு local absolute URL path ஆக இருக்க வேண்டும்.</text>
+  <text key="ender.asset.invalid_version">Invalid asset பதிப்பு</text>
+  <text key="ender.asset.invalid_path">விற்பனையாளர்கள் வழிமுறைகள் சமநிலையான வழிமுறைகள் ஆக இருக்க வேண்டும்.</text>
+  <text key="ender.asset.traversal">வழிகாட்டுதல்கள் வழிகாட்டுதல்கள் தடை செய்யப்படுகின்றன.</text>
+  <text key="ender.assets.copy_failed">பணத்தை மாற்ற முடியாது.</text>
+  <text key="ender.assets.directory_create_failed">பொருளாதார இலக்கு உருவாக்க முடியாது.</text>
+  <text key="ender.assets.directory_links_forbidden">Linked directories can not be used to publish assets என்பார்கள்.</text>
+  <text key="ender.assets.file_links_forbidden">இணைக்கப்பட்ட கோப்புகள் பொருட்களை வெளியிட பயன்படுத்த முடியாது.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Asset base path ஒரு local absolute URL path ஆக இருக்க வேண்டும்.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Invalid asset பதிப்பு</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>விற்பனையாளர்கள் வழிமுறைகள் சமநிலையான வழிமுறைகள் ஆக இருக்க வேண்டும்.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>வழிகாட்டுதல்கள் வழிகாட்டுதல்கள் தடை செய்யப்படுகின்றன.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>பணத்தை மாற்ற முடியாது.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>பொருளாதார இலக்கு உருவாக்க முடியாது.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Linked directories can not be used to publish assets என்பார்கள்.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>இணைக்கப்பட்ட கோப்புகள் பொருட்களை வெளியிட பயன்படுத்த முடியாது.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

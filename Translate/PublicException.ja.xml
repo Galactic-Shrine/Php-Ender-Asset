@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">アセットベースパスは、ローカルの絶対URLパスでなければなりません。</text>
+  <text key="ender.asset.invalid_version">無効なアセットバージョン。</text>
+  <text key="ender.asset.invalid_path">アセットパスは、相対的なローカルパスでなければなりません。</text>
+  <text key="ender.asset.traversal">資産パス横断は禁止されています。</text>
+  <text key="ender.assets.copy_failed">資産はコピーできませんでした。</text>
+  <text key="ender.assets.directory_create_failed">資産先は作成できませんでした。</text>
+  <text key="ender.assets.directory_links_forbidden">リンクされたディレクトリは、アセットを公開することができません。</text>
+  <text key="ender.assets.file_links_forbidden">リンクされたファイルは、アセットを公開することができません。</text>
+</translations>

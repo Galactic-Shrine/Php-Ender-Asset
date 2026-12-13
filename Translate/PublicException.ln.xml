@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.asset.invalid_version">ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.asset.invalid_path">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.asset.traversal">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.assets.copy_failed">Na na na na na na na na na na na na na</text>
+  <text key="ender.assets.directory_create_failed">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.assets.directory_links_forbidden">makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot.</text>
+  <text key="ender.assets.file_links_forbidden">Faili na na na na na na na na na na na na na na na</text>
+</translations>

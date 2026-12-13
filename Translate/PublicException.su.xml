@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Rute pangkalan aset kudu jadi rute URL mutus lokal.</text>
+  <text key="ender.asset.invalid_version">Versi anu sah.</text>
+  <text key="ender.asset.invalid_path">Lalakna laluan aset kudu relatif laluan lokal.</text>
+  <text key="ender.asset.traversal">Property laluan laluan dilarang.</text>
+  <text key="ender.assets.copy_failed">Aset ieu teu bisa disalin.</text>
+  <text key="ender.assets.directory_create_failed">Destinasi aset nu bisa dicipta.</text>
+  <text key="ender.assets.directory_links_forbidden">direktori nu bisa dipaké pikeun publikasi aset.</text>
+  <text key="ender.assets.file_links_forbidden">Fail nu bisa dipaké pikeun publikasi aset.</text>
+</translations>

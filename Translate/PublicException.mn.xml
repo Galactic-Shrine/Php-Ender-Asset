@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Арилжааны баз туслах нь местны апсолут URL туслах байх ёстой.</text>
+  <text key="ender.asset.invalid_version">Invalid Asset хэвлэл.</text>
+  <text key="ender.asset.invalid_path">Арилжааны туслах нь релацийн местны туслах байх ёстой.</text>
+  <text key="ender.asset.traversal">Арилжааны хоолой аялал жуулчлалын тоног төхөөрөмж болно.</text>
+  <text key="ender.assets.copy_failed">Эдүүлбэр нь copied байж болох юм.</text>
+  <text key="ender.assets.directory_create_failed">Эдүүлбэр нь үнэтэй байж болох юм.</text>
+  <text key="ender.assets.directory_links_forbidden">Холбоо барих каталог нь байгалийн хэвлэхэд ашиглаж болно.</text>
+  <text key="ender.assets.file_links_forbidden">Холбоо барих файлууд нь активууд хэвлэхэд ашиглаж болно.</text>
+</translations>

@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Asset Base bane må være en lokal absolutt URL sti."
+ender.asset.invalid_version: "Ugyldig kapitalversjon."
+ender.asset.invalid_path: "Assetsstiene må være relative lokale stier."
+ender.asset.traversal: "Det er forbudt å gå på banen."
+ender.assets.copy_failed: "Eiendommen kunne ikke kopieres."
+ender.assets.directory_create_failed: "Destinasjonen kunne ikke opprettes."
+ender.assets.directory_links_forbidden: "Lenkede mapper kan ikke brukes til å publisere eiendeler."
+ender.assets.file_links_forbidden: "Lenkede filer kan ikke brukes til å publisere eiendeler."

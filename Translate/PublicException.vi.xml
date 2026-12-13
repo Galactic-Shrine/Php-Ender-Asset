@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Đường dẫn cơ sở tài sản phải là đường dẫn URL tuyệt đối cục bộ.</text>
+  <text key="ender.asset.invalid_version">Phiên bản tài sản không hợp lệ.</text>
+  <text key="ender.asset.invalid_path">Những con đường tài sản phải là những con đường địa phương tương đối.</text>
+  <text key="ender.asset.traversal">Con đường đi vòng quanh bị cấm.</text>
+  <text key="ender.assets.copy_failed">Tài sản không thể sao chép.</text>
+  <text key="ender.assets.directory_create_failed">Không thể tạo điểm đến tài sản.</text>
+  <text key="ender.assets.directory_links_forbidden">Thư mục đã liên kết không thể được dùng để xuất bản tài sản.</text>
+  <text key="ender.assets.file_links_forbidden">Không thể sử dụng tập tin đã liên kết để xuất bản tài sản.</text>
+</translations>

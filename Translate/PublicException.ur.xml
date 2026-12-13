@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Aset Base راستے کو ایک مقامی مکمل طور پر ایک راستہ ہونا ضروری ہے.</text>
+  <text key="ender.asset.invalid_version">غیر متصل سرمایہ کاری ورژن میں.</text>
+  <text key="ender.asset.invalid_path">اس طرح کے راستے نسبتاً مقامی راستے ہونا ضروری ہے۔</text>
+  <text key="ender.asset.traversal">اسسیٹ راہداری کو حرام قرار دیا گیا ہے۔</text>
+  <text key="ender.assets.copy_failed">سرمایہ کاری کو نقل نہیں کیا جا سکتا تھا۔</text>
+  <text key="ender.assets.directory_create_failed">سرمایہ کاری کی منزل پیدا نہیں ہو سکی۔</text>
+  <text key="ender.assets.directory_links_forbidden">لنکڈ ڈائریکٹرز کو سرمایہ کاری کی اشاعت کے لیے استعمال نہیں کیا جا سکتا۔</text>
+  <text key="ender.assets.file_links_forbidden">مالیہ کی اشاعت کے لیے لنکڈ فائلیں استعمال نہیں کی جا سکتی۔</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">ប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែលជាប្រហែល។</text>
+  <text key="ender.asset.invalid_version">ប្រតិបត្តិការ Invalid Asset Version ។</text>
+  <text key="ender.asset.invalid_path">ប្រព័ន្ធប្រតិបត្តិការអាជីវកម្មត្រូវតែជាប្រព័ន្ធប្រតិបត្តិការអាជីវកម្មដែលមានប្រព័ន្ធប្រតិបត្តិការអាជីវកម្ម។</text>
+  <text key="ender.asset.traversal">អាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋាន</text>
+  <text key="ender.assets.copy_failed">សម្ភារៈនេះមិនអាចត្រូវបានកំណត់។</text>
+  <text key="ender.assets.directory_create_failed">ការបង្កើតគោលបំណងអតិថិជនមិនអាចបង្កើតឡើង។</text>
+  <text key="ender.assets.directory_links_forbidden">សៀវភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅភៅ.</text>
+  <text key="ender.assets.file_links_forbidden">ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</text>
+</translations>

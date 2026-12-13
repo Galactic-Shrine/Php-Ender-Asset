@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Pozicioni bazë iset duhet të jetë një pozicion URL absolut lokal.</text>
+  <text key="ender.asset.invalid_version">Version i pavlefshëm aset.</text>
+  <text key="ender.asset.invalid_path">Rrugët e hapura duhet të jenë relative në rrugët lokale.</text>
+  <text key="ender.asset.traversal">Rruga e hapjes është e ndaluar.</text>
+  <text key="ender.assets.copy_failed">Asetet nuk mund të kopjohen.</text>
+  <text key="ender.assets.directory_create_failed">Destinacioni i aseteve nuk mund të krijohet.</text>
+  <text key="ender.assets.directory_links_forbidden">Directories nuk mund të përdoren për publikimin e pasurive.</text>
+  <text key="ender.assets.file_links_forbidden">File e lidhur nuk mund të përdoren për të botuar vlerat.</text>
+</translations>

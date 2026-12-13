@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Asset base path- ը պետք է լինի տեղական ամբողջական URL-ը:</text>
+  <text key="ender.asset.invalid_version">Invalid asset Վիքիպահեստում</text>
+  <text key="ender.asset.invalid_path">Ճանապարհորդության քայլերը պետք է լինեն հարաբերական տեղական քայլերը:</text>
+  <text key="ender.asset.traversal">Ճանապարհորդության ճանապարհը դադարեցված է.</text>
+  <text key="ender.assets.copy_failed">Արդյոք գումարը չի կարելի կոտրել։</text>
+  <text key="ender.assets.directory_create_failed">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.assets.directory_links_forbidden">Հրատարակված գրառումները չեն կարելի օգտագործել գումար գրառելու համար:</text>
+  <text key="ender.assets.file_links_forbidden">Հրատարակված ֆիլմերը չեն կարելի օգտագործել գումար գրելու համար:</text>
+</translations>

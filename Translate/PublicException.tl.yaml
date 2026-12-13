@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Ang asset base path ay dapat isang lokal na absolute URL path."
+ender.asset.invalid_version: "Hindi tanggap na bersyong asset."
+ender.asset.invalid_path: "Ang mga landas sa asset ay dapat na relatibong lokal na mga landas."
+ender.asset.traversal: "Ipinagbabawal ang pagtahak sa takdang landas."
+ender.assets.copy_failed: "Ang asset ay hindi maaaring kopyahin."
+ender.assets.directory_create_failed: "Ang mahalagang patutunguhan ay hindi maaaring gawin."
+ender.assets.directory_links_forbidden: "Ang mga kaugnay na direktoryo ay hindi maaaring gamitin sa paglalathala ng mga aspeto."
+ender.assets.file_links_forbidden: "Ang mga linked file ay hindi maaaring gamitin sa paglalathala ng mga asset."

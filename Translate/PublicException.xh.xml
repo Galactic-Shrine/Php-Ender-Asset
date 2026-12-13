@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Ukulinganiso ibhizinisi kufuneka i-URL lokuqala ye-absolute.</text>
+  <text key="ender.asset.invalid_version">I-Invalid Asset Version</text>
+  <text key="ender.asset.invalid_path">Iindlela ze-acts must be relative lokusetyenziswa.</text>
+  <text key="ender.asset.traversal">Ukukhanyisa iintlobo ezininzi isithengiso.</text>
+  <text key="ender.assets.copy_failed">I-acts ayikwazi kubandakanya.</text>
+  <text key="ender.assets.directory_create_failed">Ukusetyenziswa kwe-akhawunti ayisetyenziswa.</text>
+  <text key="ender.assets.directory_links_forbidden">I-diagnostika ye-linked ayisetyenziswa ku-publishing imikhiqizo.</text>
+  <text key="ender.assets.file_links_forbidden">Iifayile zokusetyenziswa kubasetyenziswa kwi-akhawunti.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">ويجب أن يكون مسار قاعدة الأصول طريقاً مطلقاً محلياً.</text>
+  <text key="ender.asset.invalid_version">إصدار المورد غير صالح.</text>
+  <text key="ender.asset.invalid_path">ويجب أن تكون طرق الأصول مسارات محلية نسبية.</text>
+  <text key="ender.asset.traversal">مسار الأصول ممنوع.</text>
+  <text key="ender.assets.copy_failed">لا يمكن نسخ الأصول.</text>
+  <text key="ender.assets.directory_create_failed">ولا يمكن إيجاد وجهة الأصول.</text>
+  <text key="ender.assets.directory_links_forbidden">ولا يمكن استخدام الأدلة المترابطة لنشر الأصول.</text>
+  <text key="ender.assets.file_links_forbidden">ولا يمكن استخدام الملفات المترابطة لنشر الأصول.</text>
+</translations>

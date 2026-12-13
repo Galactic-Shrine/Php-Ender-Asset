@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Omaisuuden peruspolun on oltava paikallinen absoluuttinen URL-polku."
+ender.asset.invalid_version: "Virheellinen omaisuuserän versio."
+ender.asset.invalid_path: "Omaisuusreittien on oltava suhteellisia paikallisia polkuja."
+ender.asset.traversal: "Omaisuusreitin kulku on kielletty."
+ender.assets.copy_failed: "Hyödykettä ei voitu kopioida."
+ender.assets.directory_create_failed: "Omaisuuskohdetta ei voitu luoda."
+ender.assets.directory_links_forbidden: "Linkitettyjä hakemistoja ei voida käyttää varojen julkaisemiseen."
+ender.assets.file_links_forbidden: "Linkittyjä tiedostoja ei voida käyttää varojen julkaisemiseen."

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">La ruta de base d&#x27;activos tien de ser una ruta URL absoluta local.</text>
+  <text key="ender.asset.invalid_version">La versión de los activos envaloráu.</text>
+  <text key="ender.asset.invalid_path">Los caminos de activu tienen que ser los caminos relativos locales.</text>
+  <text key="ender.asset.traversal">El percorríu de la ruta d&#x27;activos ye prohibíu.</text>
+  <text key="ender.assets.copy_failed">La propiedá nun podía ser copiada.</text>
+  <text key="ender.assets.directory_create_failed">El destín del activu nun podía crease.</text>
+  <text key="ender.assets.directory_links_forbidden">Los directorios enllazados nun pueden utilizase pa publicar activos.</text>
+  <text key="ender.assets.file_links_forbidden">Los arquivos enlazados nun pueden utilizase pa publicar activos.</text>
+</translations>

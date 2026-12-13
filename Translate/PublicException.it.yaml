@@ -1,0 +1,8 @@
+ender.asset.invalid_base: "Il percorso base delle risorse deve essere un percorso URL assoluto locale."
+ender.asset.invalid_version: "Versione patrimoniale non valida."
+ender.asset.invalid_path: "I percorsi di asset devono essere percorsi locali relativi."
+ender.asset.traversal: "Il traversale del percorso di bene è proibito."
+ender.assets.copy_failed: "Il bene non poteva essere copiato."
+ender.assets.directory_create_failed: "La destinazione degli asset non potrebbe essere creata."
+ender.assets.directory_links_forbidden: "Le directory collegate non possono essere utilizzate per pubblicare i beni."
+ender.assets.file_links_forbidden: "I file collegati non possono essere utilizzati per pubblicare i beni."

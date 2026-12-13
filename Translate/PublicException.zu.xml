@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Umkhakha ibhizinisi kufanele kuyinto umkhakha ye-URL ye-local.</text>
+  <text key="ender.asset.invalid_version">Invalid imikhiqizo version.</text>
+  <text key="ender.asset.invalid_path">Umkhakha imikhiqizo kufanele kuyinto umkhakha imikhiqizo.</text>
+  <text key="ender.asset.traversal">Ukukhanyisa isitimela isitimela isitimela.</text>
+  <text key="ender.assets.copy_failed">I-acts ayikwazi ukufaka.</text>
+  <text key="ender.assets.directory_create_failed">Umthamo isikhwama ayikwazi ukuvelisa.</text>
+  <text key="ender.assets.directory_links_forbidden">I-diagnostika zokusetshenziswa ku-publish imikhiqizo.</text>
+  <text key="ender.assets.file_links_forbidden">I-file yokusebenzisa ku-publish imikhiqizo.</text>
+</translations>

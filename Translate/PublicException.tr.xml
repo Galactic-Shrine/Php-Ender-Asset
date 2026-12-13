@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">Zengin temel yol yerel mutlak URL yolu olmalıdır.</text>
+  <text key="ender.asset.invalid_version">Invalid varlık versiyonu.</text>
+  <text key="ender.asset.invalid_path">Varlık yolları göreceli yerel yollar olmalıdır.</text>
+  <text key="ender.asset.traversal">Varlık yolu traversal yasaktır.</text>
+  <text key="ender.assets.copy_failed">Varlık kopyalanamazdı.</text>
+  <text key="ender.assets.directory_create_failed">Varlık hedefi yaratılmadı.</text>
+  <text key="ender.assets.directory_links_forbidden">Bağlantılı yönetmenler varlıkları yayınlamak için kullanılamazlar.</text>
+  <text key="ender.assets.file_links_forbidden">Bağlantılı dosyalar varlıkları yayınlamak için kullanılamaz.</text>
+</translations>

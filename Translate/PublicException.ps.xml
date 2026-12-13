@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.asset.invalid_base">د اسټیټ بیس پړاو باید د محلي مطلق URL پړاو ده.</text>
+  <text key="ender.asset.invalid_version">Invalid اسټیټ نسخه.</text>
+  <text key="ender.asset.invalid_path">د اموال پړاو باید د نسبی محلي پړاو دي.</text>
+  <text key="ender.asset.traversal">د اموال پړاو د عبور ممنوعه ده.</text>
+  <text key="ender.assets.copy_failed">د اموال کولی شي نه شي.</text>
+  <text key="ender.assets.directory_create_failed">د داريو د مقصد جوړ شوی نه دی.</text>
+  <text key="ender.assets.directory_links_forbidden">د متصل د کټریالونه کولای شي د اموال نشر لپاره کارول نه شي.</text>
+  <text key="ender.assets.file_links_forbidden">د متصل فائلونه د اموال نشر لپاره کارول نه شي.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="so" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.asset.invalid_base" xml:space="preserve"><source>Asset base path must be a local absolute URL path.</source><target>Qalabka baabuurta waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_version" xml:space="preserve"><source>Invalid asset version.</source><target>Invalid ah version.</target></trans-unit>
+      <trans-unit id="ender.asset.invalid_path" xml:space="preserve"><source>Asset paths must be relative local paths.</source><target>Ka mid ah waa mid ah mid ah mid ah mid ah mid ah mid ah mid ah mid ah mid ah mid ah.</target></trans-unit>
+      <trans-unit id="ender.asset.traversal" xml:space="preserve"><source>Asset path traversal is forbidden.</source><target>Qalabka ka mid ah ee la mid ah ee la mid ah ee la mid ah ee la mid ah ee la mid ah.</target></trans-unit>
+      <trans-unit id="ender.assets.copy_failed" xml:space="preserve"><source>The asset could not be copied.</source><target>Ka dibna ah ayaa ka mid ka mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_create_failed" xml:space="preserve"><source>The asset destination could not be created.</source><target>Qalabka ah ayaa la soo xiriir ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.assets.directory_links_forbidden" xml:space="preserve"><source>Linked directories cannot be used to publish assets.</source><target>Haku soo xiriir waa in aad u isticmaalaa in ay u isticmaalaa in ay u isticmaalaa in ay u isticmaalaa in ay u isticmaalaa.</target></trans-unit>
+      <trans-unit id="ender.assets.file_links_forbidden" xml:space="preserve"><source>Linked files cannot be used to publish assets.</source><target>Saarka ah ayaa ka mid ah ka mid ah ka mid ah ka mid ah ka mid ah.</target></trans-unit>
+    </body>
+  </file>
+</xliff>
